@@ -1,7 +1,8 @@
 # SEED SOWING BOT:
 ## Introduction:
-Agriculture is the backbone of Indian economy as more than 70% of the population depends on it in one or the other form.
-It contributes approximately 27.4% to the gross domestic product(GDP) and accounts nearly 18% share of total value of country's export. 
+Agriculture is the backbone of Indian economy as more than 70% of the population depends on it 
+in one or the other form.It contributes approximately 27.4% to the gross domestic product(GDP) 
+and accounts nearly 18% share of total value of country's export. 
 
 In the field of agriculture, plantation begins with ploughing the land and sowing seeds. The old traditional method plough attached to an OX and tractors needs human involvement to carry the process. The driving force behind this work is to reduce the human interference in the field of agriculture and to make it cost effective.[1]
 
@@ -41,11 +42,27 @@ distance.[4]
 [seed sowing robot video]( https://www.youtube.com/watch?v=rI8dLB3Z3bc)[6]
 
 
+### Solution-4:
+The Discovery of Agriculture is the first big step towards civilized life, advancement of agricultural tools is the basic trend of agricultural improvement. Now the qualitative approach of this project is to develop a system which minimizes the working cost and also reduces the time for digging operation and seed sowing operation by utilizing solar energy to run the agribot. In this machine, solar panel is used to capture solar energy and then it is converted into electrical energy which is used to charge battery, which then gives the necessary power to a shunt wound DC motor. Ultrasonic Sensor and Digital Compass Sensor are used with the help of Wi-Fi interface operated on Android Application to manoeuvre robot in the field. This brings down labour dependency. Seed sowing and digging robot will move on various ground contours and performs digging, sowing the seed and covers the ground by closing it. The paper spells out the complete installation of the agribot including hardware and software facet.[7]
 
 References:
-1.https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
-2.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA
-3.https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA
-4.https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
-5.https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
-6.https://www.youtube.com/watch?v=rI8dLB3Z3bc
+1. 
+   Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
+
+2.
+   Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA
+
+3.
+   Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA
+
+4.
+   Retrieved from https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
+
+5.
+   Retrieved from https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
+
+6.
+   Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
+
+7.Saurabh Umarkar, Anil R. Karwankar.(Published 2016). in 2016 International Conference on Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino
+   Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar-Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
