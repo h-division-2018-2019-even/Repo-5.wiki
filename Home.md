@@ -25,9 +25,13 @@ Major parts which are used in this machine.
 5. Seed bucket.
 6. Seed chamber.
 7. Plough.[4]
+
 ADVANTAGES OF MACHINE
+
 1.Improved efficiency in planting
+
 2.Increased speed of seed planting
+
 3.placement of seeds in row with required
 distance.[4]
 ### Solution-3:
