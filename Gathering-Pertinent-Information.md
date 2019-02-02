@@ -53,8 +53,50 @@ The Discovery of Agriculture is the first big step towards civilized life, advan
                                      Fig.4 wireless Multipurpose Agriculture Robot[10]
 
 link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
+## Few DIY Projects are:
+### DIY-1:
+SEED SPREADING ROBOT:
+The components used are:(x1) Lynxmotion Tri-Track Chassis Kit
+(x1) Earthway EV-M-Spred Seed Hopper (or similar)
+(x1) Arduino Uno
+(x1) Arduino Motor Shield
+(x1) Parallax Ping Rangefinder Sensor
+(x1) 1/4 Scale Servo
+(x1) Lynxmotion 12v battery
+(x1) Vex battery charger
+(x1) M-type plug
+(x2) Multipurpose Prototype Circuit Board
+(x1) Dual Mini Prototype Circuit Board
+(x1) 7805 voltage regulator
+(x1) Heat sink
+(x1) Thermal transfer paste
+(x1) 10 uF capacitor
+(x4) 0.1uF capacitor
+(x1) 1K resistor
+(x20) Header pins
+(x1) ATS177 hall effect sensor
+(x2) 1/8" rare earth magnet
+(x4) 1-1/4" aluminum spacers
+(x4) 1-1/2" x 6-32 nuts and bolts
+(x1) 12" x 24" x 1/8" acrylic
+(x1) 6" x 6" x 1/4" plywood
+(x12) 1/4" nylon spacers
+(x12) 1" x 6-32 nuts and bolts
+(x4) 1-1/2" x 4-40 nuts and bolts
+(x8) 1/4" nylon spacers
+(x6) pens
+(x6) 1/4 x 6" nuts and bolts
+(x4) 1-1/4" aluminum spacers
+(x4) 2" x 6-32 nuts and bolts
+(x1) Assorted zip ties
+(x1) Assorted shrink tube
+(x1) Krazy Glue (gel)
+(x1) Thread lock
+(x1) 24" x 24" cardboard sheet
 
-### Components
+
+
+##  Components:
 |slno|Components|Type of component|Mechanism/Principal|Links|
 |----|---------|-----------------|-------------------|----|
 |1|Dc motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/DC_motor  |
