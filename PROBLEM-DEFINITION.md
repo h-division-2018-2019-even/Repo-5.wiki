@@ -18,3 +18,11 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |11|Should the bot able to cover the seeds with soil after sowing them?|establish functions|
 |12|Should the bot able to water the seeds?|establish functions|
 |13|Should the bot able to dig the soil?|establish functions|
+
+### OBJECTIVES
+
+1.Speed
+2.Sensing obstacles
+3.User friendly
+4.Pre-programmed path
+5.Sowing seeds at specific distance between them.
