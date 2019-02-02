@@ -6,17 +6,17 @@ and accounts nearly 18% share of total value of country's export.
 
 In the field of agriculture, plantation begins with ploughing the land and sowing seeds. The old traditional method plough attached to an OX and tractors needs human involvement to carry the process. The driving force behind this work is to reduce the human interference in the field of agriculture and to make it cost effective.[1]
 
-## Few existing solutions are as follows:
+## Existing solutions :
 ### Solution-1:
 In agriculture, apart of the land is taken into consideration and the robot introduced localizes the path and can navigate itself without human action. For ploughing, this robot is provided with tentacles attached with saw blades. The sowing mechanism initiates with long toothed gears actuated with motors. The complete body is divided into two parts the tail part acts as a container for seeds. The successor holds on all the electronics used for automating and actuation. The locomotion is provided with wheels covered under conveyor belts. Gears at the back of the robot rotate in equal speed with respect to each other with the saw blades. For each rotation every tooth on gear will take seeds and will drop them on field. Camera at the front end tracks the path for every fixed distance and at the minimum distance it takes the path pre-programmed.[1]
 
 ![seed sowing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA)
 
-  Fig.1 Vision based Agribot [2]
+                                        Fig.1 Vision based Agribot [2]
 ### Solution-2:
 ![seed sowing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA)
 
- Fig.2 Seed sowing robot [3]
+                                        Fig.2 Seed sowing robot [3]
 
 Major parts which are used in this machine.
 1. Structural frame
@@ -37,7 +37,7 @@ ADVANTAGES OF MACHINE
 distance.[4]
 ### Solution-3:
 ![seed sowing robot](https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg)
- Fig.3 Seed sowing robot [5]
+                                         Fig.3 Seed sowing robot [5]
  
 [seed sowing robot video]( https://www.youtube.com/watch?v=rI8dLB3Z3bc)[6]
 
@@ -47,6 +47,24 @@ The Discovery of Agriculture is the first big step towards civilized life, advan
 
 ### Solution-5:
 [seed sowing machines](https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT)[9]
+
+### solution-6:
+![fig.4](https://i.ytimg.com/vi/4-2n4sAJams/maxresdefault.jpg)
+                                     Fig.4 wireless Multipurpose Agriculture Robot[10]
+
+link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
+
+### Components
+|slno|component|type of component|mechanism/principal|link|
+|----|---------|-----------------|-------------------|----|
+|1|dc motor|electrical|electromagnetic inducation|  |
+|2|wheels|mechanical|  |  |
+|3|gears|mechanical|   |  |
+|4|seed strorage|mechanical|  |  |
+|5|audrino|electronic|microcontroller| |
+|6|jumper wire|electrical|conduction| |
+|7|bolts and nuts|mechanical|friction|  |
+|8|adaptor|electrical|mutual induction and conduction| |
 
 References:
 
@@ -76,3 +94,5 @@ References:
    Retrieved from 
 9.
    Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
+10.  
+    https://www.youtube.com/watch?v=4-2n4sAJams
