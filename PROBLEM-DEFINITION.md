@@ -30,3 +30,13 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 4.Pre-programmed path
 
 5.Sowing seeds at specific distance between them.
+
+### Pair-wise chart 
+
+|Objectives|speed|sensing obstacles|user friendly|pre-programmed path|distance between seeds|
+|----------|-----|-----------------|-------------|-------------------|----------------------|
+|speed|***|0|0|0|0|
+|sensing obstacles|1|***|1|1|1|
+|user friendly|1|0|***|0|0|
+|pre-programmed path|0|1|0|***|1|
+|distance between seeds|1|0|1|1|***|
