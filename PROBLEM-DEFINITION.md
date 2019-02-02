@@ -70,6 +70,7 @@ Design a seed sowing bot which senses the obstacles,follows pre-programmed path,
 3.The weight of the bot should not exceed 3Kg 
 
 4.Dimensions of the bot 
+
   length:
            
   width: 
