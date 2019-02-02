@@ -57,14 +57,14 @@ link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
 ### Components
 |slno|component|type of component|mechanism/principal|link|
 |----|---------|-----------------|-------------------|----|
-|1|dc motor|electrical|electromagnetic inducation|  |
+|1|dc motor|electrical|electromagnetic inducation|https://en.wikipedia.org/wiki/DC_motor  |
 |2|wheels|mechanical|  |  |
-|3|gears|mechanical|   |  |
+|3|gears|mechanical|produce a change in torque | https://en.wikipedia.org/wiki/Gear |
 |4|seed strorage|mechanical|  |  |
-|5|audrino|electronic|microcontroller| |
-|6|jumper wire|electrical|conduction| |
-|7|bolts and nuts|mechanical|friction|  |
-|8|adaptor|electrical|mutual induction and conduction| |
+|5|audrino|electronic|microcontroller|https://en.wikipedia.org/wiki/Arduino |
+|6|jumper wire|electrical|conduction| https://en.wikipedia.org/wiki/Wire|
+|7|bolts and nuts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
+|8|adaptor|electrical|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
 References:
 
