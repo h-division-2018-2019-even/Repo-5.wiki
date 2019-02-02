@@ -6,6 +6,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 
        ##  Table.1 Questions which helps to design our model
+
 |sl.no|Questions such as|This question helps the designer to|
 |-----|------------|----------------------------------------|
 |1|Should the bot needs to store the seeds?|establish objectives|
