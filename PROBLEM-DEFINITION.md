@@ -49,10 +49,49 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 1.Sensing obstacles 
 
-2.Sowing seeds at specific distance betweenn the two successive seeds.
+2.Sowing seeds at specific distance between the two successive seeds.
 
 3.Follows pre-programmed path
 
 4.User friendly
 
 5.Speed 
+
+## PROBLEM DEFINITION VERSION 1.1:
+
+Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.
+
+## Constraints 
+
+1.It must run for atleast 3 hours.
+
+2.It must not cost more the Rs.4000/-
+
+3.The weight of the bot should not exceed 3Kg 
+
+4.Dimensions of the bot 
+  length: 
+  width:
+  height:
+
+## PROBLEM DEFINITION VERSION 1.2:
+
+Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kg.
+
+## FUNCTIONS :
+
+1.It should dig the soil
+
+2.It should sow the seeds
+
+3.It should cover the seeds with soil
+
+4.It should water the seeds
+
+5.It should give the signal when it encounters the obstacle
+
+6.It should give the signal after the completion of the task
+
+## PROBLEM DEFINITION VERSION 1.3:
+
+Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kg.It should dig the soil,sow,cover the seeds with soil and water them.It should give the signal whenever it encounters the obstacles and also after the completion of the task.
