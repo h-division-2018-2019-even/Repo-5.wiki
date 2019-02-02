@@ -55,16 +55,16 @@ The Discovery of Agriculture is the first big step towards civilized life, advan
 link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
 
 ### Components
-|slno|component|type of component|mechanism/principal|link|
+|slno|Components|Type of component|Mechanism/Principal|Links|
 |----|---------|-----------------|-------------------|----|
-|1|dc motor|electrical|electromagnetic inducation|https://en.wikipedia.org/wiki/DC_motor  |
-|2|wheels|mechanical|  |  |
-|3|gears|mechanical|produce a change in torque | https://en.wikipedia.org/wiki/Gear |
-|4|seed strorage|mechanical|  |  |
-|5|audrino|electronic|microcontroller|https://en.wikipedia.org/wiki/Arduino |
-|6|jumper wire|electrical|conduction| https://en.wikipedia.org/wiki/Wire|
-|7|bolts and nuts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
-|8|adaptor|electrical|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
+|1|Dc motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/DC_motor  |
+|2|Wheels|mechanical| amplifying force | https://www.britannica.com/technology/wheel-and-axle |
+|3|Gears|mechanical|produce a change in torque | https://en.wikipedia.org/wiki/Gear |
+|4|Seed storage|mechanical|  preservation of seed | http://ecoursesonline.iasri.res.in/mod/page/view.php?id=17880 |
+|5|Arduino|electronic|microcontroller|https://en.wikipedia.org/wiki/Arduino |
+|6|Wire|electronic|conduction| https://en.wikipedia.org/wiki/Wire|
+|7|Nuts and Bolts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
+|8|Adapter|electronic|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
 References:
 
