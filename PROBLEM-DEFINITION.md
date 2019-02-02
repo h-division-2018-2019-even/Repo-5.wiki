@@ -44,3 +44,15 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |user friendly|1|0|***|0|0|
 |pre-programmed path|0|1|0|***|1|
 |distance between seeds|1|0|1|1|***|
+
+## Objectives in descending order
+
+1.Sensing obstacles 
+
+2.Sowing seeds at specific distance betweenn the two successive seeds.
+
+3.Follows pre-programmed path
+
+4.User friendly
+
+5.Speed 
