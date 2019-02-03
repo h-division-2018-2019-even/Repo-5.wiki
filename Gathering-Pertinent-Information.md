@@ -209,6 +209,15 @@ Table.1 components required
 |8|Stepper motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/Stepper_motor|
 |9|Ac Adapter|electrial|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
+## Components Description
+
+1.Arduino Mega 2560
+
+![Arduino mega ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr)
+
+Fig.11[19]
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[20]
+
 References:
 
 1. 
@@ -264,9 +273,9 @@ Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBo
 18. Grow Your Heirlooms.(Published on mar 3,2013).DIY Make A Hand Held Seed Sower for less than $1.
  Retrieved from https://www.youtube.com/watch?v=vVjUsMVQpBc
 19.
- Retrieved from
+ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr
 20.
- Retrieved from
+ Retrieved from  https://www.robotshop.com/media/files/PDF/ArduinoMega2560Datasheet.pdf
 21.
  Retrieved from
 22.
