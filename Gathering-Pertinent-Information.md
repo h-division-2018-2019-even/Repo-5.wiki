@@ -216,6 +216,7 @@ Table.1 components required
 ![Arduino mega ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr)
 
 Fig.11[19]
+
 The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[20]
 
 References:
@@ -257,25 +258,26 @@ References:
 12. Randofo. In .instructables.com. Seed spreading robot.
    
    Retrieved from https://www.instructables.com/id/Seed-Spreading-Robot/
-13.
-   Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
+
+13.Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
 
 14. MonteJC. instructables.com . Sonic seed sower.
     Retrieved from https://www.instructables.com/id/Sonic-Seed-Sower/
-15. 
-Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg
+
+15. Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg
 
 16. DiscipulosdeHiram. instructables.com . Agro bot (DIY Farmbot).
- Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/ 
-17.
- Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
+ Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/
+ 
+17.Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
 
 18. Grow Your Heirlooms.(Published on mar 3,2013).DIY Make A Hand Held Seed Sower for less than $1.
  Retrieved from https://www.youtube.com/watch?v=vVjUsMVQpBc
-19.
- Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr
-20.
- Retrieved from  https://www.robotshop.com/media/files/PDF/ArduinoMega2560Datasheet.pdf
+
+19. Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr
+
+20. Retrieved from  https://www.robotshop.com/media/files/PDF/ArduinoMega2560Datasheet.pdf
+
 21.
  Retrieved from
 22.
