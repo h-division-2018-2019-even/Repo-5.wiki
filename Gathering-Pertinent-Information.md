@@ -206,7 +206,8 @@ Table.1 components required
 |5|Arduino|electronic|microcontroller|https://en.wikipedia.org/wiki/Arduino |
 |6|Wire|electronic|conduction| https://en.wikipedia.org/wiki/Wire|
 |7|Nuts and Bolts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
-|8|Adapter|electronic|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
+|8|Stepper motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/Stepper_motor|
+|9|Adapter|electronic|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
 References:
 
