@@ -99,6 +99,7 @@ The components used are:(x1) Lynxmotion Tri-Track Chassis Kit
 ##  Components:
 
 Table.1 components required
+
 |slno|Components|Type of component|Mechanism/Principal|Links|
 |----|---------|-----------------|-------------------|----|
 |1|Dc motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/DC_motor  |
