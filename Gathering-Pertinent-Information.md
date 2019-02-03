@@ -175,21 +175,50 @@ Mount the drivers on the CNC shield, and then place the Shield on the arduino un
 
 ### DIY-4:
 HAND HELD SEED SOWER:
+
 ![Hand held seed sower](https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg)
   Fig.10 Hand held seed sower  [17]
+
 Components:
+
 Components used are:
 Half inch PVC pipe,
 Duck tape,
 Connector.
+
 Procedure to make hand held seed sower is:
 1.Cut one side of the PVC pipe upto half the mark.
 2.To make it firm use the duck tape around the cut end of the pipe.
 3.Put the connect at the other end to collect the seeds. 
-[18]
 
+    [Hand held seed sower](https://www.youtube.com/watch?v=vVjUsMVQpBc) [18]
 
+### DIY-5:
+FOUR-ROW PINPOINT SEEDER:
 
+![Four-row pinpoint seeder](https://www.smallfarmtools.com/image/cache/data/fst_t-453-08_four_row_pinpoint_seeder-500x500.jpg)
+  Fig.11 Four-Row Pinpoint Seeder [19]
+
+It is an excellent tool for greenhouse planting. The Four-Row Pinpoint Seeder can be used to plants four rows 2-1/4" apart, or, optionally, two rows 4-1/2" apart or two rows 6-3/4" apart.It is designed to be pulled and built to last longer. Handle is included and comes standard with four seed-hole-size dimples, appropriate for small- to medium-size seed, so that you can efficiently plant tiny seeds with pinpoint accuracy.
+
+[Four-Row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs) [20]
+
+### DIY-6:
+ BIKE PLANTER:
+
+![Bike planter](https://i.ytimg.com/vi/qESUwk3aMLQ/hqdefault.jpg)
+  Fig.12 Bike planter [21]
+
+Working and its procedure:
+
+It is driven backward and upside down so that the transmission can work properly.It is easy to use and can be transported easily. There is insertion of a double disc opener and it is connected with the seed hopper.The base fixes the seed hopper and the gear shifts.The seed metering mechanism is driven by the bicycle's gearing system.It is best suited for cultivation and inoculated seed trials.
+
+[Bike planter](https://youtu.be/qESUwk3aMLQ)[22]
+### DIY-7:
+
+![Seed sower](http://worldbookandnews.com/wp-content/uploads/2017/09/garden-seed-planter-seed-planter-for-tractor-.jpg)
+                     Fig.13 Seed sower    [23]
+[Seed sower](https://www.youtube.com/watch?v=xjBDA_Zd9eM&index=4&tlist=PLcOHQtABiWpXMebGwlxNdAVDoYZfwglxs)[24]
 
 
 
@@ -204,110 +233,47 @@ Table.1 components required
 |3|Gears|mechanical|produce a change in torque | https://en.wikipedia.org/wiki/Gear |
 |4|Seed storage|mechanical|  preservation of seed | http://ecoursesonline.iasri.res.in/mod/page/view.php?id=17880 |
 |5|Arduino|electronic|microcontroller|https://en.wikipedia.org/wiki/Arduino |
-|6|Wire|electrial|conduction| https://en.wikipedia.org/wiki/Wire|
+|6|Wire|electronic|conduction| https://en.wikipedia.org/wiki/Wire|
 |7|Nuts and Bolts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
-|8|Stepper motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/Stepper_motor|
-|9|Ac Adapter|electrial|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
+|8|Adapter|electronic|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
-##  Major Components Description
-
-### 1.Arduino Mega 2560
-
-![Arduino mega ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr)
-
-Fig.11[19]
-
-The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[20]
-
-### 2.Dc motor
-
-![dc motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7nHSM2br2jEk2vB9PpJXN7aBDRQ-ILM3ew0-JhXu7wrFxPlhY)
-
-Fig.12[21]
-
-A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.[22]
-
-### 3.Jumper wire
-
-![wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PRU6AKUGR8lDKPU5HU7o2fvuVX-c3RLUIlbzre8WgVLz_cvkww)
-
-Fig.13[23]
-
-
-A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering[24]
-
-### 4.Ac Adapter
-
-![adapter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35FXXC0n3ygVY8R2Qdg5vxkptVNDWglQ6XF069Ig30FmL7SUo)
-
-Fig.14[25]
-
-An AC adapter, AC/DC adapter, or AC/DC converter[1] is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers.[26]
-
-### 5.Breadboard 
-
-![breadboard](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ZnbyFCDUoU5dIbcc3yRtmtOPoBRn70AOCdFPDcvmftUj3-YTMg)
-
-Fig.15[27]
-
-A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.[28]
-
-### 6.Resistors
-
-![resistors](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSryfnmJOYIfTLKO3u4RQD2hOd9VbmQ_a5g-xAs8XVA-367RTkW)
-
-Fig.16[29]
-
-A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses[30]
-
-### 7.Wheels
-
-![wheels](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRyrAQB5tswJZLsrVMnDzNWgBVc3KNe5OA0XjxjP5dfYSFrni8hQ)
-
-Fig.17[31]
-
- A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by gravity or torque to the wheel about its axis, thereby making together one of the six simple machines.[32]
-
+## Direct Solutions Available are:
+### Solution-1:
 
 
 References:
 
-1. 
+ 1. 
    Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
 
-2.
-   Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA
+ 2.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA
 
-3.
-   Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA
+ 3.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA
 
-4. Assistant Professor, Dept. of Mechanical Engineering, Nanasaheb Mahadik College of Engineering
+ 4. Assistant Professor, Dept. of Mechanical Engineering, Nanasaheb Mahadik College of Engineering
    2P. G Scholar, Mechanical Engg., Government College of Engineering Karad, India
    4Student, Govt. College of Engineering and Research Awasari, Pune 
    https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
 
-5.
-   Retrieved from https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
+ 5.Retrieved from https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
 
-6.
+ 6.
    Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
 
-7. Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
+ 7. Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
    Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
-   
    Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar- 
    Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
-8.
+ 8.
    Retrieved from 
-9.
+ 9.
    Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
 10.  
    Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
-11.
-   Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
+
+11.Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
 
 12. Randofo. In .instructables.com. Seed spreading robot.
-   
    Retrieved from https://www.instructables.com/id/Seed-Spreading-Robot/
 
 13.Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
@@ -318,51 +284,23 @@ References:
 15. Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg
 
 16. DiscipulosdeHiram. instructables.com . Agro bot (DIY Farmbot).
- Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/
- 
-17.Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
+ Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/ 
+
+17. Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
 
 18. Grow Your Heirlooms.(Published on mar 3,2013).DIY Make A Hand Held Seed Sower for less than $1.
- Retrieved from https://www.youtube.com/watch?v=vVjUsMVQpBc
+    Retrieved from https://www.youtube.com/watch?v=vVjUsMVQpBc
 
-19. Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr
+19. Retrieved from https://www.smallfarmtools.com/image/cache/data/fst_t-453-08_four_row_pinpoint_seeder-500x500.jpg
 
-20. Retrieved from  https://www.robotshop.com/media/files/PDF/ArduinoMega2560Datasheet.pdf
+20.JohnnysSeeds.(Published on May 9, 2011).Four-row Pinpoint Seeder.
+   Retrieved from https://www.youtube.com/watch?v=RdSCRx5G4Qs
 
-21.
- Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7nHSM2br2jEk2vB9PpJXN7aBDRQ-ILM3ew0-JhXu7wrFxPlhY
+21. Retrieved from https://i.ytimg.com/vi/qESUwk3aMLQ/hqdefault.jpg
 
-22.
- Retrieved from https://en.wikipedia.org/wiki/DC_motor
+22. Marcio Voss.(Published on Jul 25, 2013).Manual seeding with a bike planter.
+    Retrieved from https://youtu.be/qESUwk3aMLQ
 
-23.
-Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PRU6AKUGR8lDKPU5HU7o2fvuVX-c3RLUIlbzre8WgVLz_cvkww
+23.Retrieved from http://worldbookandnews.com/wp-content/uploads/2017/09/garden-seed-planter-seed-planter-for-tractor-.jpg
 
-24.
-Retrieved from https://en.wikipedia.org/wiki/Jump_wire
-
-25.
-Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35FXXC0n3ygVY8R2Qdg5vxkptVNDWglQ6XF069Ig30FmL7SUo
-
-26.
-Retrieved from https://en.wikipedia.org/wiki/AC_adapter
-
-27.
-Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ZnbyFCDUoU5dIbcc3yRtmtOPoBRn70AOCdFPDcvmftUj3-YTMg
-
-28.
-Retrieved from http://wiring.org.co/learning/tutorials/breadboard/
-
-29.
-Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSryfnmJOYIfTLKO3u4RQD2hOd9VbmQ_a5g-xAs8XVA-367RTkW
-
-30.
-Retrieved from https://en.wikipedia.org/wiki/Resistor
-
-31.
-Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRyrAQB5tswJZLsrVMnDzNWgBVc3KNe5OA0XjxjP5dfYSFrni8hQ
-
-32.
-Retrieved from https://en.wikipedia.org/wiki/Wheel
-
-33.
+24.Retrieved from https://www.youtube.com/watch?v=xjBDA_Zd9eM&index=4&tlist=PLcOHQtABiWpXMebGwlxNdAVDoYZfwglxs
