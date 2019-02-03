@@ -12,11 +12,11 @@ In agriculture, apart of the land is taken into consideration and the robot intr
 
 ![seed sowing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA)
 
-                                        Fig.1 Vision based Agribot [2]
+                 Fig.1 Vision based Agribot [2]
 ### Solution-2:
 ![seed sowing robot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA)
 
-                                        Fig.2 Seed sowing robot [3]
+                 Fig.2 Seed sowing robot [3]
 
 Major parts which are used in this machine.
 1. Structural frame
@@ -37,7 +37,8 @@ ADVANTAGES OF MACHINE
 distance.[4]
 ### Solution-3:
 ![seed sowing robot](https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg)
-                                         Fig.3 Seed sowing robot [5]
+                                         
+               Fig.3 Seed sowing robot [5]
  
 [seed sowing robot video]( https://www.youtube.com/watch?v=rI8dLB3Z3bc)[6]
 
@@ -45,16 +46,26 @@ distance.[4]
 ### Solution-4:
 The Discovery of Agriculture is the first big step towards civilized life, advancement of agricultural tools is the basic trend of agricultural improvement. Now the qualitative approach of this project is to develop a system which minimizes the working cost and also reduces the time for digging operation and seed sowing operation by utilizing solar energy to run the agribot. In this machine, solar panel is used to capture solar energy and then it is converted into electrical energy which is used to charge battery, which then gives the necessary power to a shunt wound DC motor. Ultrasonic Sensor and Digital Compass Sensor are used with the help of Wi-Fi interface operated on Android Application to manoeuvre robot in the field. This brings down labour dependency. Seed sowing and digging robot will move on various ground contours and performs digging, sowing the seed and covers the ground by closing it. The paper spells out the complete installation of the agribot including hardware and software facet.[7]
 
+![Agribot](https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Prototype-of-Agribot.png)
+ 
+           
+         Fig.4 Agribot [8]
+
 ### Solution-5:
 [seed sowing machines](https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT)[9]
 
+![Seed drill](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg) 
+   
+         Fig.5 Seed sowing machine [9]
 ### solution-6:
 ![fig.4](https://i.ytimg.com/vi/4-2n4sAJams/maxresdefault.jpg)
                                      Fig.6 wireless Multipurpose Agriculture Robot[10]
 
 link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
+
 ## Few DIY Projects are:
 ### DIY-1:
+
 SEED SPREADING ROBOT:
 
 
@@ -116,15 +127,24 @@ Components of Sonic Seed Sower are:
 4) Scissors 
 
 Procedure to make Sonic seed sower:
+
 *Cut the slat about 8 inches longer than your toothbrush. 
+
 *Cut one end to a point and gently crease the slat into a “V” shape for about half its length. 
+
 *Attach slat to toothbrush with rubber band.
+
 *To use the sower you place some seed in the channel and turn the brush on.
+
 *The seed will march down the "V" like ants at a picnic. 
+
 *By adjusting your grip (pinching down) on the “V” shaped part of the slat and adjusting the angle you have a huge measure of control.
+
 *cut off the handle of the funnel and taped it to a piece of mini blind slat.
 You could use hot glue also.
+
 *drill a small hole, in this case 5/32",in the funnel to allow it to slip over the metal vibrating tip of the toothbrush.
+
 *A litle bend in the mini blind slat and a zip tie,and its done.[14]
 
 ### DIY-3:
@@ -214,14 +234,51 @@ Working and its procedure:
 It is driven backward and upside down so that the transmission can work properly.It is easy to use and can be transported easily. There is insertion of a double disc opener and it is connected with the seed hopper.The base fixes the seed hopper and the gear shifts.The seed metering mechanism is driven by the bicycle's gearing system.It is best suited for cultivation and inoculated seed trials.
 
 [Bike planter](https://youtu.be/qESUwk3aMLQ)[22]
+
 ### DIY-7:
 
 ![Seed sower](http://worldbookandnews.com/wp-content/uploads/2017/09/garden-seed-planter-seed-planter-for-tractor-.jpg)
                      Fig.13 Seed sower    [23]
+
 [Seed sower](https://www.youtube.com/watch?v=xjBDA_Zd9eM&index=4&tlist=PLcOHQtABiWpXMebGwlxNdAVDoYZfwglxs)[24]
 
+### DIY-8:
+ 4-GANG SEED SOWER:
 
+![4-Gang Seed Sower](https://i2.wp.com/makezine.com/wp-content/uploads/2015/11/seeder1.jpg?resize=1200%2C670&strip=all&ssl=1)
 
+    Fig.14   4-GANG SEED SOWER [25]
+
+The hinges and the funnels were really cheap – and that should have meant the project could have been called ‘Make a seeder for under 20 dollars!” or something – but the chain cost 30 euro, which added a lot. We did try different lengths and thicknesses of chain – but really, the longer and heavier the better. The holes in this one are 10mm wide and would work (I think) for any big pelleted seeds like kale, carrot, buckwheat, sugar beet, fodder beet, parsnip – and quite possibly grains too.[26]
+
+[ 4-Gang Seed Sower](https://www.youtube.com/watch?v=OxRsMZN9aI8)[26]
+
+### DIY-9:
+SOW PERFECT SEEDER:
+![Sow Perfect Seeder](https://static.wixstatic.com/media/5d18cf_4fd8375396f34e4aa143da7bb8b98c62~mv2.jpg)
+         Fig.15 Sow Perfect Seeder [27]
+
+The "Sow Perfect Seeder" is a new precision seeding  tool for Home gardeners planting all types of seed in gardens, used by Organic growers utilizing pelleted or un pelleted seed .  Can be used in greenhouse applications for seed starting on vegetables like broccoli, tomatoes, cabbage, flowers like portulaca. Helps handling small seeds. Proper spacing of seeds in gardens and trays. Helps start seedlings. Does the work of commercial type seeders without high cost. Easy to use seeder. Best way on earth to sow small seeds.
+[Sow Perfect Seeder](https://www.youtube.com/watch?v=nJ2lSi01cuE) [28]
+
+### DIY-10:
+SMALL SEED DISPENSER:
+
+![Small seed dispenser](https://i.ytimg.com/vi/71IFb0uw4W0/hqdefault.jpg)
+
+     Fig.16 Small seed dispenser [29]
+
+[Small seed dispenser](https://www.youtube.com/watch?v=71IFb0uw4W0)[30]
+
+### DIY-11:
+NEEDLE SEEDER:
+
+![ Needle seeder](https://i.ytimg.com/vi/sU87nVbK5aM/hqdefault.jpg)
+
+      Fig.17 NEEDLE SEEDER [31]
+
+A needle seeder machine prototype that can do about 70 trays per hour without optimization. Made from commonly available parts apart from Luer lock needles, Sparkfun Vacuum pump, 3-way air valves and the venerable smoothieboard.
+[Needle seeder](https://www.youtube.com/watch?v=sU87nVbK5aM&feature=youtu.be)[32]
 ##  Components:
 
 Table.1 components required
@@ -264,8 +321,8 @@ References:
    Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
    Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar- 
    Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
- 8.
-   Retrieved from 
+ 8.Retrieved from
+https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Prototype-of-Agribot.png
  9.
    Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
 10.  
@@ -303,4 +360,25 @@ References:
 
 23.Retrieved from http://worldbookandnews.com/wp-content/uploads/2017/09/garden-seed-planter-seed-planter-for-tractor-.jpg
 
-24.Retrieved from https://www.youtube.com/watch?v=xjBDA_Zd9eM&index=4&tlist=PLcOHQtABiWpXMebGwlxNdAVDoYZfwglxs
+24.Way Out West Blow-in blog.(Published on Jul 11, 2014).Our New Homemade Seed Sower ( - And How We Got There!).
+   Retrieved from https://www.youtube.com/watch?v=xjBDA_Zd9eM&index=4&tlist=PLcOHQtABiWpXMebGwlxNdAVDoYZfwglxs
+
+25.Retrieved from https://i2.wp.com/makezine.com/wp-content/uploads/2015/11/seeder1.jpg?resize=1200%2C670&strip=all&ssl=1
+
+26.Way Out West Blow-in blog.(Published on May 23, 2015).New and Improved Homemade 4-Gang Seed Sower.
+   Retrieved from https://www.youtube.com/watch?v=OxRsMZN9aI8
+
+27.Retrieved from https://static.wixstatic.com/media/5d18cf_4fd8375396f34e4aa143da7bb8b98c62~mv2.jpg
+
+28.Kirk.(Published on Apr 8, 2017).Sow Perfect Seeder / inexpensive garden seeder.
+   Retrieved from https://www.youtube.com/watch?v=nJ2lSi01cuE
+
+29.Retrieved from https://i.ytimg.com/vi/71IFb0uw4W0/hqdefault.jpg
+
+30.Michigansnowpony.(Published on May 24, 2012).Small seed dispenser Idea.
+   Retrieved from https://www.youtube.com/watch?v=71IFb0uw4W0
+
+31.Retrieved from https://i.ytimg.com/vi/sU87nVbK5aM/hqdefault.jpg
+
+32.Seeder.(Published on Apr 3, 2015).diy needle seeder.
+   Retrieved from https://www.youtube.com/watch?v=sU87nVbK5aM&feature=youtu.be
