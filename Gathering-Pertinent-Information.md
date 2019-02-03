@@ -209,7 +209,7 @@ Table.1 components required
 |8|Stepper motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/Stepper_motor|
 |9|Ac Adapter|electrial|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
-## Components Description
+##  Major Components Description
 
 ### 1.Arduino Mega 2560
 
