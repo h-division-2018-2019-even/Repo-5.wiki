@@ -23,15 +23,15 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |12|Should the bot able to water the seeds?|Yes,it should|establish functions|
 |13|Should the bot able to dig the soil?|Yes,it should|establish functions|
 
-## Table 2.
+## Table 2.Survey and Requirements
 
 |From survey|Requriments|
 |-----------|-----------|
-|Source of power|usage of ac adpater|
-|use of microcontroller|arduino mega 2560|
-|Digging the soil|use of dc motor|
-|Watering the seeds|water stroage tank|
-|Sowing the one seed at once|use of stepper motor| 
+|Source of power|Usage of ac adpater|
+|use of microcontroller|Arduino mega 2560|
+|Digging the soil|Use of dc motor|
+|Watering the seeds|Water stroage tank|
+|Sowing the one seed at once|Use of stepper motor| 
 
 ### OBJECTIVES
 
