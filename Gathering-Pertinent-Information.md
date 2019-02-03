@@ -227,9 +227,14 @@ Fig.12[21]
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.[22]
 
-### 3.
+### 3.Jumper wire
+
+![wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PRU6AKUGR8lDKPU5HU7o2fvuVX-c3RLUIlbzre8WgVLz_cvkww)
+
+Fig.13[23]
 
 
+A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering[24]
 
 References:
 
@@ -295,3 +300,30 @@ References:
 
 22.
  Retrieved from https://en.wikipedia.org/wiki/DC_motor
+
+23.
+Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PRU6AKUGR8lDKPU5HU7o2fvuVX-c3RLUIlbzre8WgVLz_cvkww
+
+24.
+Retrieved from https://en.wikipedia.org/wiki/Jump_wire
+
+25.
+Retrieved from
+
+26.
+Retrieved from
+
+27.
+Retrieved from
+
+28.
+Retrieved from
+
+29.
+Retrieved from
+
+30.
+Retrieved from
+
+31.
+Retrieved from
