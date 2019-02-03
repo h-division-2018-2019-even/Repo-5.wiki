@@ -211,13 +211,21 @@ Table.1 components required
 
 ## Components Description
 
-1.Arduino Mega 2560
+### 1.Arduino Mega 2560
 
 ![Arduino mega ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuslP5KiCKl__q1v6m9LnBnsG6RLnqAECx_kEUyCMN0rWYjArr)
 
 Fig.11[19]
 
 The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[20]
+
+### 2.Dc motor
+
+![dc motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7nHSM2br2jEk2vB9PpJXN7aBDRQ-ILM3ew0-JhXu7wrFxPlhY)
+
+Fig.12[21]
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.[22]
 
 References:
 
@@ -279,6 +287,7 @@ References:
 20. Retrieved from  https://www.robotshop.com/media/files/PDF/ArduinoMega2560Datasheet.pdf
 
 21.
- Retrieved from
+ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7nHSM2br2jEk2vB9PpJXN7aBDRQ-ILM3ew0-JhXu7wrFxPlhY
+
 22.
- Retrieved from
+ Retrieved from https://en.wikipedia.org/wiki/DC_motor
