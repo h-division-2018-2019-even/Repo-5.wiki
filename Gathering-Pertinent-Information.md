@@ -262,6 +262,10 @@ A resistor is a passive two-terminal electrical component that implements electr
 
 ### 7.Wheels
 
+![wheels](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRyrAQB5tswJZLsrVMnDzNWgBVc3KNe5OA0XjxjP5dfYSFrni8hQ)
+
+Fig.17[31]
+
  A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by gravity or torque to the wheel about its axis, thereby making together one of the six simple machines.[32]
 
 
@@ -356,9 +360,9 @@ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSryfnmJOYIf
 Retrieved from https://en.wikipedia.org/wiki/Resistor
 
 31.
-Retrieved from
+Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRyrAQB5tswJZLsrVMnDzNWgBVc3KNe5OA0XjxjP5dfYSFrni8hQ
 
 32.
-Retrieved from
+Retrieved from https://en.wikipedia.org/wiki/Wheel
 
 33.
