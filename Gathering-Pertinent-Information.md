@@ -238,7 +238,7 @@ A jump wire (also known as jumper wire, or jumper) is an electrical wire, or gro
 
 4.Ac Adapter
 
-![adapter'](https://www.google.com/search?q=ac+adapter&rlz=1C1CHBF_enIN834IN834&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjc5ZX-55_gAhXMwI8KHVNCBD4Q_AUIDigB&biw=1364&bih=697#imgrc=dL1KkdgB5hQBOM:)
+![adapter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35FXXC0n3ygVY8R2Qdg5vxkptVNDWglQ6XF069Ig30FmL7SUo)
 
 Fig.14[25]
 
@@ -316,7 +316,7 @@ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PRU6AKUGR
 Retrieved from https://en.wikipedia.org/wiki/Jump_wire
 
 25.
-Retrieved from https://www.google.com/search?q=ac+adapter&rlz=1C1CHBF_enIN834IN834&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjc5ZX-55_gAhXMwI8KHVNCBD4Q_AUIDigB&biw=1364&bih=697#imgrc=dL1KkdgB5hQBOM:
+Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35FXXC0n3ygVY8R2Qdg5vxkptVNDWglQ6XF069Ig30FmL7SUo
 
 26.
 Retrieved from https://en.wikipedia.org/wiki/AC_adapter
