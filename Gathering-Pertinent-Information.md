@@ -120,6 +120,7 @@ Procedure to make Sonic seed sower:
 You could use hot glue also.
 *drill a small hole, in this case 5/32",in the funnel to allow it to slip over the metal vibrating tip of the toothbrush.
 *A litle bend in the mini blind slat and a zip tie,and its done.[14]
+### DIY-3:
 
 
 
