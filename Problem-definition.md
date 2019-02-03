@@ -45,7 +45,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 5.Sowing seeds at specific distance between them.
 
-### Table.2 Pair-wise chart 
+### Table.3 Pair-wise chart 
 
 |Objectives|speed|sensing obstacles|user friendly|pre-programmed path|distance between seeds|
 |----------|-----|-----------------|-------------|-------------------|----------------------|
