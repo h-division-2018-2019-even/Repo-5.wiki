@@ -50,49 +50,77 @@ The Discovery of Agriculture is the first big step towards civilized life, advan
 
 ### solution-6:
 ![fig.4](https://i.ytimg.com/vi/4-2n4sAJams/maxresdefault.jpg)
-                                     Fig.4 wireless Multipurpose Agriculture Robot[10]
+                                     Fig.6 wireless Multipurpose Agriculture Robot[10]
 
 link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
 ## Few DIY Projects are:
 ### DIY-1:
 SEED SPREADING ROBOT:
-The components used are:(x1) Lynxmotion Tri-Track Chassis Kit
-(x1) Earthway EV-M-Spred Seed Hopper (or similar)
-(x1) Arduino Uno
-(x1) Arduino Motor Shield
-(x1) Parallax Ping Rangefinder Sensor
-(x1) 1/4 Scale Servo
-(x1) Lynxmotion 12v battery
-(x1) Vex battery charger
-(x1) M-type plug
-(x2) Multipurpose Prototype Circuit Board
-(x1) Dual Mini Prototype Circuit Board
-(x1) 7805 voltage regulator
-(x1) Heat sink
-(x1) Thermal transfer paste
-(x1) 10 uF capacitor
-(x4) 0.1uF capacitor
-(x1) 1K resistor
-(x20) Header pins
-(x1) ATS177 hall effect sensor
-(x2) 1/8" rare earth magnet
-(x4) 1-1/4" aluminum spacers
-(x4) 1-1/2" x 6-32 nuts and bolts
-(x1) 12" x 24" x 1/8" acrylic
-(x1) 6" x 6" x 1/4" plywood
-(x12) 1/4" nylon spacers
-(x12) 1" x 6-32 nuts and bolts
-(x4) 1-1/2" x 4-40 nuts and bolts
-(x8) 1/4" nylon spacers
-(x6) pens
-(x6) 1/4 x 6" nuts and bolts
-(x4) 1-1/4" aluminum spacers
-(x4) 2" x 6-32 nuts and bolts
-(x1) Assorted zip ties
-(x1) Assorted shrink tube
-(x1) Krazy Glue (gel)
-(x1) Thread lock
-(x1) 24" x 24" cardboard sheet
+
+
+![Seed spreading Robot](https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg)
+
+              Fig.7 Seed spreading robot [11]
+The components used are:(x1) Lynxmotion Tri-Track Chassis Kit,
+(x1) Earthway EV-M-Spred Seed Hopper (or similar),
+(x1) Arduino Uno,
+(x1) Arduino Motor Shield,
+(x1) Parallax Ping Rangefinder Sensor,
+(x1) 1/4 Scale Servo,
+(x1) Lynxmotion 12v battery,
+(x1) Vex battery charger,
+(x1) M-type plug,
+(x2) Multipurpose Prototype Circuit Board,
+(x1) Dual Mini Prototype Circuit Board,
+(x1) 7805 voltage regulator,
+(x1) Heat sink,
+(x1) Thermal transfer paste,
+(x1) 10 uF capacitor,
+(x4) 0.1uF capacitor,
+(x1) 1K resistor,
+(x20) Header pins,
+(x1) ATS177 hall effect sensor,
+(x2) 1/8" rare earth magnet,
+(x4) 1-1/4" aluminum spacers,
+(x4) 1-1/2" x 6-32 nuts and bolts,
+(x1) 12" x 24" x 1/8" acrylic,
+(x1) 6" x 6" x 1/4" plywood,
+(x12) 1/4" nylon spacers,
+(x12) 1" x 6-32 nuts and bolts,
+(x4) 1-1/2" x 4-40 nuts and bolts,
+(x8) 1/4" nylon spacers,
+(x6) pens,
+(x6) 1/4 x 6" nuts and bolts,
+(x4) 1-1/4" aluminum spacers,
+(x4) 2" x 6-32 nuts and bolts,
+(x1) Assorted zip ties,
+(x1) Assorted shrink tube,
+(x1) Krazy Glue (gel),
+(x1) Thread lock,
+(x1) 24" x 24" cardboard sheet.
+The way that this robot is working is that it engages the seed spreader, travels towards the far fence, and counts the number of motor rotations it takes to get there. Once it is within a few inches of the wall, it turns right and travels about a foot and a half (disengaging the seed spreader). It then turns right again and travels back across the lawn (engaging the seed spreader). However, since there is no longer a wall to sense, the robot counts the number of motor rotations and travels back the same distance it traveled towards the wall. When it gets back to this side, it turns left, travels about a foot and a half (disengaging the seed spreader), turns left again (engaging the seed spreader), and then repeats the routine. The routine is repeated until it turns to the side and encounters the side wall within a foot's distance (or so).[12]
+
+### DIY-2:
+SONIC SEED SOWER:
+![Sonic seed sower](https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg)
+ Fig.8 Sonic seed sower [13]
+Components of Sonic Seed Sower are:
+1) A Sonicare or other sonic type toothbrush (You may be able to use other types of electric toothbrushes or a Sonicare)
+2) A single slat from a vinyl mini blind
+3) A rubber band
+4) Scissors 
+Procedure to make Sonic seed sower:
+*Cut the slat about 8 inches longer than your toothbrush. 
+*Cut one end to a point and gently crease the slat into a “V” shape for about half its length. 
+*Attach slat to toothbrush with rubber band.
+*To use the sower you place some seed in the channel and turn the brush on.
+*The seed will march down the "V" like ants at a picnic. 
+*By adjusting your grip (pinching down) on the “V” shaped part of the slat and adjusting the angle you have a huge measure of control.
+*cut off the handle of the funnel and taped it to a piece of mini blind slat.
+You could use hot glue also.
+*drill a small hole, in this case 5/32",in the funnel to allow it to slip over the metal vibrating tip of the toothbrush.
+*A litle bend in the mini blind slat and a zip tie,and its done.[14]
+
 
 
 
@@ -133,8 +161,9 @@ References:
 6.
    Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
 
-7. Saurabh Umarkar, Anil R. Karwankar.(Published 2016). in 2016 International Conference on 
-   Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino
+7. Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
+   Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
+   
    Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar- 
    Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
 8.
@@ -142,4 +171,16 @@ References:
 9.
    Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
 10.  
-    https://www.youtube.com/watch?v=4-2n4sAJams
+   Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
+11.
+   Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
+
+12. Randofo. In .instructables.com. Seed spreading robot.
+   
+   Retrieved from https://www.instructables.com/id/Seed-Spreading-Robot/
+13.
+   Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
+
+14. MonteJC. In instructables.com. Sonic seed sower.
+   
+   etrieved from https://www.instructables.com/id/Sonic-Seed-Sower/
