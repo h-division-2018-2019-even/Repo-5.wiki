@@ -244,6 +244,16 @@ Fig.14[25]
 
 An AC adapter, AC/DC adapter, or AC/DC converter[1] is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers.[26]
 
+### 5.Breadboard 
+
+![breadboard](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ZnbyFCDUoU5dIbcc3yRtmtOPoBRn70AOCdFPDcvmftUj3-YTMg)
+
+Fig.15[27]
+
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.[28]
+
+
+
 References:
 
 1. 
@@ -322,10 +332,10 @@ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35FXXC0n3y
 Retrieved from https://en.wikipedia.org/wiki/AC_adapter
 
 27.
-Retrieved from
+Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ZnbyFCDUoU5dIbcc3yRtmtOPoBRn70AOCdFPDcvmftUj3-YTMg
 
 28.
-Retrieved from
+Retrieved from http://wiring.org.co/learning/tutorials/breadboard/
 
 29.
 Retrieved from
