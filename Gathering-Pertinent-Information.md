@@ -236,7 +236,7 @@ Fig.13[23]
 
 A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering[24]
 
-4.Ac Adapter
+### 4.Ac Adapter
 
 ![adapter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS35FXXC0n3ygVY8R2Qdg5vxkptVNDWglQ6XF069Ig30FmL7SUo)
 
@@ -259,6 +259,10 @@ A breadboard is a solderless device for temporary prototype with electronics and
 Fig.16[29]
 
 A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses[30]
+
+### 7.Wheels
+
+ A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by gravity or torque to the wheel about its axis, thereby making together one of the six simple machines.[32]
 
 
 
@@ -353,3 +357,8 @@ Retrieved from https://en.wikipedia.org/wiki/Resistor
 
 31.
 Retrieved from
+
+32.
+Retrieved from
+
+33.
