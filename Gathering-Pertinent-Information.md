@@ -227,6 +227,10 @@ Fig.12[21]
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.[22]
 
+### 3.
+
+
+
 References:
 
 1. 
