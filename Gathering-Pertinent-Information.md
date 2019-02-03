@@ -61,6 +61,8 @@ SEED SPREADING ROBOT:
 ![Seed spreading Robot](https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg)
 
               Fig.7 Seed spreading robot [11]
+
+Components:
 The components used are:(x1) Lynxmotion Tri-Track Chassis Kit,
 (x1) Earthway EV-M-Spred Seed Hopper (or similar),
 (x1) Arduino Uno,
@@ -98,17 +100,21 @@ The components used are:(x1) Lynxmotion Tri-Track Chassis Kit,
 (x1) Krazy Glue (gel),
 (x1) Thread lock,
 (x1) 24" x 24" cardboard sheet.
+
+WORKING:
 The way that this robot is working is that it engages the seed spreader, travels towards the far fence, and counts the number of motor rotations it takes to get there. Once it is within a few inches of the wall, it turns right and travels about a foot and a half (disengaging the seed spreader). It then turns right again and travels back across the lawn (engaging the seed spreader). However, since there is no longer a wall to sense, the robot counts the number of motor rotations and travels back the same distance it traveled towards the wall. When it gets back to this side, it turns left, travels about a foot and a half (disengaging the seed spreader), turns left again (engaging the seed spreader), and then repeats the routine. The routine is repeated until it turns to the side and encounters the side wall within a foot's distance (or so).[12]
 
 ### DIY-2:
 SONIC SEED SOWER:
 ![Sonic seed sower](https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg)
  Fig.8 Sonic seed sower [13]
+
 Components of Sonic Seed Sower are:
 1) A Sonicare or other sonic type toothbrush (You may be able to use other types of electric toothbrushes or a Sonicare)
 2) A single slat from a vinyl mini blind
 3) A rubber band
 4) Scissors 
+
 Procedure to make Sonic seed sower:
 *Cut the slat about 8 inches longer than your toothbrush. 
 *Cut one end to a point and gently crease the slat into a “V” shape for about half its length. 
@@ -120,87 +126,67 @@ Procedure to make Sonic seed sower:
 You could use hot glue also.
 *drill a small hole, in this case 5/32",in the funnel to allow it to slip over the metal vibrating tip of the toothbrush.
 *A litle bend in the mini blind slat and a zip tie,and its done.[14]
+
 ### DIY-3:
 AGRO BOT (DIY FARMBOT):
 
-        ![agro bot](http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg)
-                     Fig.9 Agro bot (Farm bot) [15]
+ ![agro bot](http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg)
+                     
+              Fig.9 Agro bot (Farm bot) [15]
 
 
 Procedure to make agrobot:
-
 1. Cut the aluminum profile to obtain 3 pieces of 50cm and 3 of 30cm.
-
 2. Cut the sill to machine the pieces, following the designs.
-
 3. Place the 4 box-profile connections, two per side on opposite sides of the 50X50X15cm wooden box, using two M5 screws to adjust it to the wooden box. Place a tnut in each of the remaining holes of the corner box plates.
-
 4. Take a 50cm aluminum profile and slide it through the two T nut on one side, adjust and ensure there is no play. Repeat for the other side.
-
 5. Add 4 bearings or rims to the Lower Wheel Supports, in the holes that form a square. This following the arrangement for each tire, one M5 screw, three nuts and two washers. Place two tnuts in the remaining holes in the Lower Roller Supports.
-
 6. Take a 30cm aluminum profile and place a support Wheels down on one of the edges, adjusting the Tnuts. Repeat procedure for the other frame support.
-
 7. Place the base of the motor on the other end of one of the profiles in which a Marco support was previously placed.
-
 8. Place the guide support on the profile with a remaining Wheel Support Bracket remaining.
-
 9. Place a NEMA 17 motor on the base of the motor already mounted on the aluminum profile. Use M3 screws. This engine will be the Y-axis engine
-
 10. Use the 5mm GT2 pulley and put it on the shaft arrow of the Y axis, position the flexible coupling from 5 to 8mm on the shaft of the Y axis motor. Adjust the pulley with oppressors.
-
 11. Place three tnuts on the X-axis profile supports. Make sure that both supports are aligned and on the same side.
-
 12. Join the Y axis profile supports, one with the motor base of the X axis and the other with the guide support. Use M3 screws.
-
 13. Place a bearing 608 on the guide support.
-
 14. Use the rims of the frame supports to slide each of the profiles, one on each side. Ensure that the motor remains with the coupling to the inside of the box.
-
 15. Align both profiles of 30cm to be able to go through the bearing the 8mm linear guide until you reach the flexible coupling. Adjust with oppressors.
-
 16. Place the GT2 Band on each side of the box, ensuring that it runs inside the aluminum profile and under the rims of the frame supports, through the pulley
-
 17. Assemble the center plate with the 12 rims, the nut core of the Z axis and a NEMA 17 engine, until it looks like the image.
-
 18. Insert the nut M5 into the nut base.
-
 19. Place a NEMA 17 motor on the previously printed Z motor base.
-
 20. Place a 5 to 5mm coupling on the arrow of the Z motor
-
 21. Place a 30cm profile on the Z motor base with the help of tnuts.
-
 22. Run the profile of 30cm by the rims that form a vertical rail in the central plate.
-
 23. Insert the toothed rod through the nut located on the nut base until it reaches the Z motor coupling. Adjust with oppressors.
-
 24. Slide a 50 cm profile into the horizontal rail of the central plate.
-
 25. Secure the 50cm profile to the X-axis supports, ensuring that the central plate is already mounted.
-
 26. Place the project box on one side of the wooden box. Secure with wooden beads.
-
 27. With the help of a drill, drill the project box from the top and side, to remove the cables.
-
 28. Check the length of the motor cables, in case these are not long enough to reach the project box, use 20 gauge cable to make the extension. It is recommended to cover the motor cables with thermo-flex.
 Mount the drivers on the CNC shield, and then place the Shield on the arduino uno.
-
 29. Ensure the connection of the 12V source to the CNC shield.
-
 30. Place the arduino inside the project box mounted next to the wooden box.
-
 31. Connect the motors to their corresponding driver.
-
 32. Connect the arduino to the computer.
-
 33. Place the relays in the relay module.
-
 34. Solder and place the Limit Switch to be able to know where the initial position would be.
-
 35. Solder the power supplies and pumps to the relay tables. [16]
 
 ### DIY-4:
+HAND HELD SEED SOWER:
+![Hand held seed sower](https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg)
+  Fig.10 Hand held seed sower  [17]
+Components:
+Components used are:
+Half inch PVC pipe,
+Duck tape,
+Connector.
+Procedure to make hand held seed sower is:
+1.Cut one side of the PVC pipe upto half the mark.
+2.To make it firm use the duck tape around the cut end of the pipe.
+3.Put the connect at the other end to collect the seeds. 
+[18]
 
 
 
@@ -265,16 +251,17 @@ References:
    Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
 
 14. MonteJC. instructables.com . Sonic seed sower.
-   
-   Retrieved from https://www.instructables.com/id/Sonic-Seed-Sower/
+    Retrieved from https://www.instructables.com/id/Sonic-Seed-Sower/
 15. 
 Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg
+
 16. DiscipulosdeHiram. instructables.com . Agro bot (DIY Farmbot).
  Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/ 
 17.
- Retrieved from
-18.
- Retrieved from
+ Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
+
+18. Grow Your Heirlooms.(Published on mar 3,2013).DIY Make A Hand Held Seed Sower for less than $1.
+ Retrieved from https://www.youtube.com/watch?v=vVjUsMVQpBc
 19.
  Retrieved from
 20.
