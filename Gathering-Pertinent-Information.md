@@ -122,10 +122,10 @@ References:
 3.
    Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA
 
-4.Assistant Professor, Dept. of Mechanical Engineering, Nanasaheb Mahadik College of Engineering
-2P. G Scholar, Mechanical Engg., Government College of Engineering Karad, India
-4Student, Govt. College of Engineering and Research Awasari, Pune 
- https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
+4. Assistant Professor, Dept. of Mechanical Engineering, Nanasaheb Mahadik College of Engineering
+   2P. G Scholar, Mechanical Engg., Government College of Engineering Karad, India
+   4Student, Govt. College of Engineering and Research Awasari, Pune 
+   https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
 
 5.
    Retrieved from https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
