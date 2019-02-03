@@ -236,6 +236,14 @@ Fig.13[23]
 
 A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering[24]
 
+4.Ac Adapter
+
+![adapter'](https://www.google.com/search?q=ac+adapter&rlz=1C1CHBF_enIN834IN834&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjc5ZX-55_gAhXMwI8KHVNCBD4Q_AUIDigB&biw=1364&bih=697#imgrc=dL1KkdgB5hQBOM:)
+
+Fig.14[25]
+
+An AC adapter, AC/DC adapter, or AC/DC converter[1] is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers.[26]
+
 References:
 
 1. 
@@ -308,10 +316,10 @@ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-PRU6AKUGR
 Retrieved from https://en.wikipedia.org/wiki/Jump_wire
 
 25.
-Retrieved from
+Retrieved from https://www.google.com/search?q=ac+adapter&rlz=1C1CHBF_enIN834IN834&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjc5ZX-55_gAhXMwI8KHVNCBD4Q_AUIDigB&biw=1364&bih=697#imgrc=dL1KkdgB5hQBOM:
 
 26.
-Retrieved from
+Retrieved from https://en.wikipedia.org/wiki/AC_adapter
 
 27.
 Retrieved from
