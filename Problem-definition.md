@@ -7,21 +7,21 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
         Table.1 Questions which helps to design our model
 
-|sl.no|Questions such as|This question helps the designer to|
-|-----|------------|----------------------------------------|
-|1|Should the bot needs to store the seeds?|establish objectives|
-|2|Should the bot needs to sense the obstacles?|establish objectives|
-|3|What should be the path of the bot?|establish objectives|
-|4|What must be the speed of the bot?|establish objectives|
-|5|For how many hours it should run?|establish constraints|
-|6|What should be the maximum cost the bot?|establish constraints|
-|7|What should be the weight of the bot?|establish constraints|
-|8|What should be the dimensions of the bot?|establish constraints|
-|9|What it must do when it encounters the obstacles?|establish functions|
-|10|What it must do after the completion of the task?|establish functions|
-|11|Should the bot able to cover the seeds with soil after sowing them?|establish functions|
-|12|Should the bot able to water the seeds?|establish functions|
-|13|Should the bot able to dig the soil?|establish functions|
+|sl.no|Questions such as|Answers such as|This question helps the designer to|
+|-----|-----------------|---------------|-----------------------------------|
+|1|Should the bot needs to store the seeds?|Yes,it should|establish objectives|
+|2|Should the bot needs to sense the obstacles?|Yes,it should|establish objectives|
+|3|What should be the path of the bot?|The path of the bot must be pre-programmed|establish objectives|
+|4|What must be the speed of the bot?|As required|establish objectives|
+|5|For how many hours it should run?|It should run for 3hours|establish constraints|
+|6|What should be the maximum cost the bot?|Rs.4000/-|establish constraints|
+|7|What should be the weight of the bot?|Not more then 3kg|establish constraints|
+|8|What should be the dimensions of the bot?| |establish constraints|
+|9|What it must do when it encounters the obstacles?|It should give signal like making sound or by blinking LED |establish functions|
+|10|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
+|11|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
+|12|Should the bot able to water the seeds?|Yes,it should|establish functions|
+|13|Should the bot able to dig the soil?|Yes,it should|establish functions|
 
 ### OBJECTIVES
 
