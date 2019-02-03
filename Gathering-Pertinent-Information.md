@@ -204,10 +204,10 @@ Table.1 components required
 |3|Gears|mechanical|produce a change in torque | https://en.wikipedia.org/wiki/Gear |
 |4|Seed storage|mechanical|  preservation of seed | http://ecoursesonline.iasri.res.in/mod/page/view.php?id=17880 |
 |5|Arduino|electronic|microcontroller|https://en.wikipedia.org/wiki/Arduino |
-|6|Wire|electronic|conduction| https://en.wikipedia.org/wiki/Wire|
+|6|Wire|electrial|conduction| https://en.wikipedia.org/wiki/Wire|
 |7|Nuts and Bolts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
 |8|Stepper motor|electrical|electromagnetic induction|https://en.wikipedia.org/wiki/Stepper_motor|
-|9|Adapter|electronic|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
+|9|Ac Adapter|electrial|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
 References:
 
