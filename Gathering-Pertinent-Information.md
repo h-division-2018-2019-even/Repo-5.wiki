@@ -278,7 +278,9 @@ NEEDLE SEEDER:
       Fig.17 NEEDLE SEEDER [31]
 
 A needle seeder machine prototype that can do about 70 trays per hour without optimization. Made from commonly available parts apart from Luer lock needles, Sparkfun Vacuum pump, 3-way air valves and the venerable smoothieboard.
+
 [Needle seeder](https://www.youtube.com/watch?v=sU87nVbK5aM&feature=youtu.be)[32]
+
 ##  Components:
 
 Table.1 components required
@@ -300,8 +302,7 @@ Table.1 components required
 
 References:
 
- 1. 
-   Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
+ 1.Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
 
  2.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA
 
@@ -321,17 +322,18 @@ References:
    Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
    Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar- 
    Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
+
  8.Retrieved from
 https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Prototype-of-Agribot.png
- 9.
-   Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
-10.  
-   Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
+
+ 9. Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
+
+10. Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
 
 11.Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
 
 12. Randofo. In .instructables.com. Seed spreading robot.
-   Retrieved from https://www.instructables.com/id/Seed-Spreading-Robot/
+    Retrieved from https://www.instructables.com/id/Seed-Spreading-Robot/
 
 13.Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
 
