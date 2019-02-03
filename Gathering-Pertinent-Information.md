@@ -252,6 +252,14 @@ Fig.15[27]
 
 A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.[28]
 
+### 6.Resistors
+
+![resistors](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSryfnmJOYIfTLKO3u4RQD2hOd9VbmQ_a5g-xAs8XVA-367RTkW)
+
+Fig.16[29]
+
+A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to reduce current flow, adjust signal levels, to divide voltages, bias active elements, and terminate transmission lines, among other uses[30]
+
 
 
 References:
@@ -338,10 +346,10 @@ Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ZnbyFCDUo
 Retrieved from http://wiring.org.co/learning/tutorials/breadboard/
 
 29.
-Retrieved from
+Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSryfnmJOYIfTLKO3u4RQD2hOd9VbmQ_a5g-xAs8XVA-367RTkW
 
 30.
-Retrieved from
+Retrieved from https://en.wikipedia.org/wiki/Resistor
 
 31.
 Retrieved from
