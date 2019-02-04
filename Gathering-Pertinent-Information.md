@@ -72,9 +72,9 @@ Fertilizer,
 temperature sensing,
 water storing,
 solar power operated,
-360 degree rotate. [41]
+360 degree rotate. [10]
 
- [Wireless Multipurpose Agriculture Robot](https://www.youtube.com/watch?v=4-2n4sAJams)[41]
+ [Wireless Multipurpose Agriculture Robot](https://www.youtube.com/watch?v=4-2n4sAJams)[10]
 
 ## Few DIY Projects are:
 ### DIY-1:
