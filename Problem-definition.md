@@ -16,7 +16,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |5|For how many hours it should run?|It should run for 3hours|establish constraints|
 |6|What should be the maximum cost the bot?|Rs.4000/-|establish constraints|
 |7|What should be the weight of the bot?|Not more then 3kg|establish constraints|
-|8|What should be the dimensions of the bot?| |establish constraints|
+|8|What should be the dimensions of the bot?|Maximum dimenions should be (45X30X25)cm |establish constraints|
 |9|What it must do when it encounters the obstacles?|It should give signal like making sound or by blinking LED |establish functions|
 |10|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
 |11|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
@@ -79,13 +79,13 @@ Design a seed sowing bot which senses the obstacles,follows pre-programmed path,
 
 3.The weight of the bot should not exceed 3Kg 
 
-4.Dimensions of the bot 
+4.Maximum Dimensions of the bot 
 
-  length:
+  length: 45 cm
            
-  width: 
+  width : 30 cm
       
-  height:
+  height: 25 cm
 
 ## PROBLEM DEFINITION VERSION 1.2:
 
