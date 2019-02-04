@@ -395,7 +395,7 @@ Our average cost estimation of the bot is under Rs.4000/-
 
 
 
-References:
+## References:
 
  1.Dr. K A Sunitha1, G S G S Suraj2, CH P N Sowrya2, G Atchyut Sriram2, D Shreyas2 and T Srinivas2.
   (Published under licence by IOP Publishing Ltd).Agricultural robot designed for seeding mechanism.
