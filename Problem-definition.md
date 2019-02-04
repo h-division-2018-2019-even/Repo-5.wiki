@@ -33,7 +33,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |Watering the seeds|Water storage tank|
 |Sowing the one seed at once|Use of stepper motor| 
 
-### OBJECTIVES
+### OBJECTIVES:
 
 1.Speed
 
@@ -55,7 +55,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |pre-programmed path|0|1|0|***|1|
 |distance between seeds|1|0|1|1|***|
 
-## Objectives in descending order
+## Objectives in descending order:
 
 1.Sensing obstacles 
 
@@ -71,7 +71,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.
 
-## Constraints 
+## Constraints:
 
 1.It must run for atleast 3 hours.
 
