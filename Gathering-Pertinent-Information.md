@@ -502,5 +502,4 @@ References:
 
 40.Retrieved from https://www.machinenmotor.com/details/tractor-driven-automatic-seed-cum-fertilizer-drill-0918vdb-31746-mahabubnagar-hyderabad/?gclid=CjwKCAiAv9riBRANEiwA9Dqv1TJRgohxLazhQM6kySN-b1EQ1GKE9zSRz6gws2gbyXj2IyeKyaIvABoC7nIQAvD_BwE
 
-41.Tech-Work.(Published on Apr 26, 2016).Wireless Multipurpose Agriculture Robot.
-  Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
+
