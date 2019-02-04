@@ -27,7 +27,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 |From survey|Requriments|
 |-----------|-----------|
-|Source of power|Usage of ac adpater|
+|Source of power|Usage of ac adapter|
 |use of microcontroller|Arduino mega 2560|
 |Digging the soil|Use of dc motor|
 |Watering the seeds|Water storage tank|
