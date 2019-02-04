@@ -89,7 +89,7 @@ Design a seed sowing bot which senses the obstacles,follows pre-programmed path,
 
 ## PROBLEM DEFINITION VERSION 1.2:
 
-Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kg.
+Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more than 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm.
 
 ## FUNCTIONS :
 
@@ -108,4 +108,4 @@ Design a seed sowing bot which senses the obstacles,follows pre-programmed path,
 
 ## PROBLEM DEFINITION VERSION 1.3:
 
-Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kg.It should dig the soil,sow,cover the seeds with soil and water them.It should give the signal whenever it encounters the obstacles and also after the completion of the task.
+Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm.It should dig the soil,sow,cover the seeds with soil and water them.It should give the signal whenever it encounters the obstacles and also after the completion of the task.
