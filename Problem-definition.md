@@ -5,7 +5,7 @@ Mrs.Neha
 Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 
-        Table.1 Questions which helps to design our model
+   ## Table.1: Questions which helps to design our model
 
 |sl.no|Questions such as|Answers such as|This question helps the designer to|
 |-----|-----------------|---------------|-----------------------------------|
@@ -23,7 +23,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |12|Should the bot able to water the seeds?|Yes,it should|establish functions|
 |13|Should the bot able to dig the soil?|Yes,it should|establish functions|
 
-## Table 2.Survey and Requirements
+## Table 2.:Survey and Requirements
 
 |From survey|Requriments|
 |-----------|-----------|
