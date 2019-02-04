@@ -207,8 +207,11 @@ Duck tape,
 Connector.
 
 Procedure to make hand held seed sower is:
+
 1.Cut one side of the PVC pipe upto half the mark.
+
 2.To make it firm use the duck tape around the cut end of the pipe.
+
 3.Put the connect at the other end to collect the seeds. 
 
     [Hand held seed sower](https://www.youtube.com/watch?v=vVjUsMVQpBc) [18]
@@ -363,7 +366,15 @@ Tractor Driven Automatic Seed Cum Fertilizer Drill:
 •Suitable for sowing Maize, Gram, Wheat, Ground-Nut, Cotton seed, Castor, Paddy, Garlic, Cumin seed, Soya been, Sunflower, all types of Grains, Cereals & Pulses seeds. [40]
 
 ## COST ESTIMATION:
-The cost estimation of the existing solutions  is nearly about 10,000 to 15,000 Rupees.
+The average cost estimation of the existing solutions  is nearly about Rs.10,000/- to Rs.15,000/- Rupees.
+
+Our average cost estimation of the bot is under Rs.4000/-
+
+|components required|cost|
+|-------------------|----|
+|Arduino kit|Rs.2000/-|
+|Other components and back up money|Rs.1700/-|
+|Total cost|Rs.3700/-|
 
 
 
@@ -371,11 +382,13 @@ References:
 
  1.Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
 
- 2.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96-N9PogCA
+ 2.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96- 
+   N9PogCA
 
- 3.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk-wTXJZXQMQA
+ 3.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO-ZabT2nd7xW3DrqzVLE-o1EoRXwah_tyE_dZDPk- 
+   wTXJZXQMQA
 
- 4. Assistant Professor, Dept. of Mechanical Engineering, Nanasaheb Mahadik College of Engineering
+ 4.Assistant Professor, Dept. of Mechanical Engineering, Nanasaheb Mahadik College of Engineering
    2P. G Scholar, Mechanical Engg., Government College of Engineering Karad, India
    4Student, Govt. College of Engineering and Research Awasari, Pune 
    https://www.irjet.net/archives/V4/i9/IRJET-V4I9122.pdf
@@ -384,45 +397,46 @@ References:
 
  6.Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
 
- 7. Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
+ 7.Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
    Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
    Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar- 
    Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
 
- 8.Retrieved from https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Prototype-of-Agribot.png
+ 8.Retrieved from 
+ https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Protot ype-of-Agribot.png
 
- 9. Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
+ 9.Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
 
-10. Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
+ 10. Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
 
-11.Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
+ 11.Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
 
-12. Randofo. In .instructables.com. Seed spreading robot.
+ 12. Randofo. In .instructables.com. Seed spreading robot.
     Retrieved from https://www.instructables.com/id/Seed-Spreading-Robot/
 
-13.Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
+ 13.Retrieved from https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg
 
-14. MonteJC. instructables.com . Sonic seed sower.
+ 14. MonteJC. instructables.com . Sonic seed sower.
     Retrieved from https://www.instructables.com/id/Sonic-Seed-Sower/
 
-15. Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg
+ 15. Retrieved from http://www.roboticgizmos.com/wp-content/uploads/2016/07/11/FarmBot-Genesis.jpg
 
-16. DiscipulosdeHiram. instructables.com . Agro bot (DIY Farmbot).
- Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/ 
+ 16. DiscipulosdeHiram. instructables.com . Agro bot (DIY Farmbot).
+   Retrieved from https://www.instructables.com/id/Agro-Bot-DIY-FARMBOT/ 
 
-17. Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
+ 17. Retrieved from https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg
 
-18. Grow Your Heirlooms.(Published on mar 3,2013).DIY Make A Hand Held Seed Sower for less than $1.
+ 18. Grow Your Heirlooms.(Published on mar 3,2013).DIY Make A Hand Held Seed Sower for less than $1.
     Retrieved from https://www.youtube.com/watch?v=vVjUsMVQpBc
 
-19. Retrieved from https://www.smallfarmtools.com/image/cache/data/fst_t-453-08_four_row_pinpoint_seeder-500x500.jpg
+ 19. Retrieved from https://www.smallfarmtools.com/image/cache/data/fst_t-453-08_four_row_pinpoint_seeder-500x500.jpg
 
-20.JohnnysSeeds.(Published on May 9, 2011).Four-row Pinpoint Seeder.
+ 20.JohnnysSeeds.(Published on May 9, 2011).Four-row Pinpoint Seeder.
    Retrieved from https://www.youtube.com/watch?v=RdSCRx5G4Qs
 
-21. Retrieved from https://i.ytimg.com/vi/qESUwk3aMLQ/hqdefault.jpg
+ 21. Retrieved from https://i.ytimg.com/vi/qESUwk3aMLQ/hqdefault.jpg
 
-22. Marcio Voss.(Published on Jul 25, 2013).Manual seeding with a bike planter.
+ 22. Marcio Voss.(Published on Jul 25, 2013).Manual seeding with a bike planter.
     Retrieved from https://youtu.be/qESUwk3aMLQ
 
 23.Retrieved from http://worldbookandnews.com/wp-content/uploads/2017/09/garden-seed-planter-seed-planter-for-tractor-.jpg
