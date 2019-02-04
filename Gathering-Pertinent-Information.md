@@ -296,8 +296,75 @@ Table.1 components required
 |7|Nuts and Bolts|mechanical|friction|https://en.wikipedia.org/wiki/Nut_(hardware)  |
 |8|Adapter|electronic|mutual induction and conduction|https://en.wikipedia.org/wiki/Adapter |
 
-## Direct Solutions Available are:
+## Direct Solutions Available and the observations from our surroundings are:
+
 ### Solution-1:
+AgriPro Earth Auger with Drill:
+
+![AgriPro earth drill](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR7E6nCNC3SRei-8w20XX2mAAbdavhkviEZP7a_J0SE36lc9YXjwNvMLnEe3iShn8-cVk3v1zuLIw&usqp=CAc)
+
+      Fig.18 AgriPro Earth Auger with Drill Bit 71 CC APEA71 [33]
+
+Features:
+
+Type of Product :	Earth Auger
+
+Engine Displacement :	71 CC
+
+Engine Type :	Air-cooled, 2-stroke, Single Cylinder
+
+Gear Ratio :	32:1
+
+Fuel Tank Capacity :	1200 ml [34]
+
+### Solution-2:
+KISANKRAFT Manual Seeder Cum Fertiliser:
+
+![KISANKRAFT Manual Seeder Cum Fertiliser KK-MSD-SF02](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS1h-pk-uZkeM3wHQhx8MeQaZ_cNMoZ0gF2I5hao9gDpKFCBPeyQXOx5GSxW_Olf8WbjABYvgrO9F8&usqp=CAc)
+
+     Fig.19 KISANKRAFT Manual Seeder Cum Fertiliser KK-MSD-SF02 [35]
+
+Features:
+
+Type of Product :	Seeder Cum Fertiliser
+
+Model No :	KK-MSD-SF02
+
+Sub Type :	Manual [36]
+
+### Solution-3:
+Hand operated Automatic Seed drill:
+
+![Hand operated Automatic Seed drill](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTP39MEhyyci5lHz-qJaDqro63zvvaSfxc20FTPAJjH3VqWH1MAxGUUPJ8DGIONFauM1FMfncb7tGI&usqp=CAc)
+
+      Fig.20 Hand operated Automatic Seed drill [37]
+
+It Is Operated By Single Person. Its Teeth Is Adjustable For Smooth Operating It Is More Suitable For Small Farmer It Is Operated By Less Man Power Which Seed for Sowing: Wheat, Ground Nut, Cotton Seed, Castor, Garlic, Maize, Cumin Seed, Soya Bean, Sunflower, Paddy (dry Land) All Types Of Grains Cereals & Pulses Seeds. [38]
+
+### Solution-4:
+Tractor Driven Automatic Seed Cum Fertilizer Drill:
+
+![Tractor Driven Automatic Seed Cum Fertilizer Drill](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQlFM39XPV-sh5rxFr43dB2kxWocC10v6XNxZoireAanjkG5srOlYK7qtLrucdo-04PXC01uZ5PRnM&usqp=CAc)
+
+     Fig.21 Tractor Driven Automatic Seed Cum Fertilizer Drill [39]
+
+ Features:
+
+•Power take off requirement of >35hp
+
+•Provided with seed hopper capacity of 55 kg
+
+•Fertilizer capacity of 65 kg
+
+•Equipped with 9tyne for effective ploughing
+
+•Adjustable row to row spacing of 7”
+
+•Suitable for sowing Maize, Gram, Wheat, Ground-Nut, Cotton seed, Castor, Paddy, Garlic, Cumin seed, Soya been, Sunflower, all types of Grains, Cereals & Pulses seeds. [40]
+
+## COST ESTIMATION:
+The cost estimation of the existing solutions  is nearly about 10,000 to 15,000 Rupees.
+
 
 
 References:
@@ -315,16 +382,14 @@ References:
 
  5.Retrieved from https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
 
- 6.
-   Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
+ 6.Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
 
  7. Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
    Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
    Retrieved from https://www.semanticscholar.org/paper/Automated-seed-sowing-agribot-using-arduino-Umarkar- 
    Karwankar/4f4deb6aaad0a3c322f3e94997e38bdc6bd8e1fa
 
- 8.Retrieved from
-https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Prototype-of-Agribot.png
+ 8.Retrieved from https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Prototype-of-Agribot.png
 
  9. Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
 
@@ -384,3 +449,19 @@ https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig
 
 32.Seeder.(Published on Apr 3, 2015).diy needle seeder.
    Retrieved from https://www.youtube.com/watch?v=sU87nVbK5aM&feature=youtu.be
+
+33.Retrieved from https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR7E6nCNC3SRei-8w20XX2mAAbdavhkviEZP7a_J0SE36lc9YXjwNvMLnEe3iShn8-cVk3v1zuLIw&usqp=CAc
+
+34.Retrieved from https://www.industrybuying.com/earth-auger-agripro-AGR.EAR.31517191/?utm_source=Google&utm_medium=PLA&utm_campaign=PLA_Agriculture_Garden_and_Landscaping&gclid=CjwKCAiAv9riBRANEiwA9Dqv1XlnNDLn8fweR_YPX5OVvO6dUekeVDr1drzHZ35NYw-D7iAfD2Hf6hoCWKcQAvD_BwE
+
+35.Retrieved from https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS1h-pk-uZkeM3wHQhx8MeQaZ_cNMoZ0gF2I5hao9gDpKFCBPeyQXOx5GSxW_Olf8WbjABYvgrO9F8&usqp=CAc
+
+36.Retrieved from https://www.industrybuying.com/seed-planter-kisankraft-AGR.SEE.31315382/?utm_source=Google&utm_medium=PLA&utm_campaign=PLA_Agriculture_Garden_and_Landscaping&gclid=CjwKCAiAv9riBRANEiwA9Dqv1YeSAkVBThEY0f1M5sFqiFffs_CFhCm89y7Aram1d-waGESHnJd62xoC6HQQAvD_BwE
+
+37.Retrieved from https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTP39MEhyyci5lHz-qJaDqro63zvvaSfxc20FTPAJjH3VqWH1MAxGUUPJ8DGIONFauM1FMfncb7tGI&usqp=CAc
+
+38.Retrieved from https://krushikendra.com/hand_operated_automatic_seed_drill?gclid=CjwKCAiAv9riBRANEiwA9Dqv1Z1q17o1oAUS0stBhqOceVjyQxfjwYcHEV1i41M4DKEQ8v1rYqCMfRoCdhAQAvD_BwE
+
+39.Retrieved from https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQlFM39XPV-sh5rxFr43dB2kxWocC10v6XNxZoireAanjkG5srOlYK7qtLrucdo-04PXC01uZ5PRnM&usqp=CAc
+
+40.Retrieved from https://www.machinenmotor.com/details/tractor-driven-automatic-seed-cum-fertilizer-drill-0918vdb-31746-mahabubnagar-hyderabad/?gclid=CjwKCAiAv9riBRANEiwA9Dqv1TJRgohxLazhQM6kySN-b1EQ1GKE9zSRz6gws2gbyXj2IyeKyaIvABoC7nIQAvD_BwE
