@@ -13,16 +13,17 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |2|Should the bot be sensitive to the obstacles?|Yes,it should|establish objectives|
 |3|What level of accessibility is desired?|Should be easily accessible by the farmer |establish objectives|
 |4|Do you want the bot to spray fertilizers as well?|Yes,it should |establish objectives|
-|5|?|Yes,it should|establish objectives|
-|6|For how many hours it should run?|It should run for 3hours|establish constraints|
-|7|What should be the maximum cost the bot?|Rs.4000/-|establish constraints|
-|8|What should be the weight of the bot?|Not more then 3kg|establish constraints|
-|9|What should be the dimensions of the bot?|Maximum dimenions should be (45X30X25)cm |establish constraints|
-|10|What it must do when it encounters the obstacles?|It should give signal|establish functions|
-|11|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
-|12|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
-|13|Should the bot able to water the seeds?|Yes,it should|establish functions|
-|14|Should the bot able to dig the soil?|Yes,it should|establish functions|
+|5|Should the bot be rugged in nature?|Yes,it should|establish objectives|
+|6|How much area should it cover in a run?|It should run for 100 m^2|establish constraints|
+|7|For how many hours it should run?|It should run for 3hours|establish constraints|
+|8|What should be the maximum cost the bot?|Rs.4000/-|establish constraints|
+|9|What should be the weight of the bot?|Not more then 3kg|establish constraints|
+|10|What should be the dimensions of the bot?|Maximum dimenions should be (45X30X25)cm |establish constraints|
+|11|What it must do when it encounters the obstacles?|It should give signal|establish functions|
+|12|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
+|13|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
+|14|Should the bot able to water the seeds?|Yes,it should|establish functions|
+|15|Should the bot able to dig the soil?|Yes,it should|establish functions|
 
 ## Table 2.:Survey and Requirements
 
