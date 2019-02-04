@@ -30,7 +30,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |Source of power|Usage of ac adpater|
 |use of microcontroller|Arduino mega 2560|
 |Digging the soil|Use of dc motor|
-|Watering the seeds|Water stroage tank|
+|Watering the seeds|Water storage tank|
 |Sowing the one seed at once|Use of stepper motor| 
 
 ### OBJECTIVES
