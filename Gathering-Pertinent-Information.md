@@ -397,7 +397,9 @@ Our average cost estimation of the bot is under Rs.4000/-
 
 References:
 
- 1.Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
+ 1.Dr. K A Sunitha1, G S G S Suraj2, CH P N Sowrya2, G Atchyut Sriram2, D Shreyas2 and T Srinivas2.
+  (Published under licence by IOP Publishing Ltd).Agricultural robot designed for seeding mechanism.
+  Retrieved from https://iopscience.iop.org/article/10.1088/1757-899X/197/1/012043
 
  2.Retrieved from https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgw2NRz-XhbA5rlBXs4Zw3IINT4zvzo-83jLTijIzD96- 
    N9PogCA
@@ -412,7 +414,8 @@ References:
 
  5.Retrieved from https://i.ytimg.com/vi/rI8dLB3Z3bc/maxresdefault.jpg
 
- 6.Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
+ 6.takeoff edu.(Published on Jan 3, 2018).Automatic Seed Sowing Robot Project.
+   Retrieved from https://www.youtube.com/watch?v=rI8dLB3Z3bc
 
 7.Saurabh Umarkar, Anil R. Karwankar.(Published 2016). In 2016 International Conference on 
    Communication and signal processing(ICCSP. Automated seed sowing agribot using arduino.
@@ -422,9 +425,11 @@ References:
  8.Retrieved from 
  https://www.researchgate.net/profile/Amer_Gulam/publication/282952945/figure/fig5/AS:570689376788491@1513074358794/Protot ype-of-Agribot.png
 
-9.Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
+9.Kalidass.( on Mar 15, 2017).Seed Sowing Machine PPT.
+  Retrieved from https://www.scribd.com/presentation/341936448/Seed-Sowing-Machine-PPT
 
-10. Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
+10.Tech-Work.(Published on Apr 26, 2016).Wireless Multipurpose Agriculture Robot.
+  Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
 
  11.Retrieved from https://scr3.golem.de/screenshots/1307/Seed-Spreading-Robot/thumb620/F791HDJHHOFNU89.LARGE.jpg
 
