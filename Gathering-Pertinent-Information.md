@@ -57,11 +57,24 @@ The Discovery of Agriculture is the first big step towards civilized life, advan
 ![Seed drill](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg) 
    
          Fig.5 Seed sowing machine [9]
-### solution-6:
+
+### Solution-6:
+
 ![fig.4](https://i.ytimg.com/vi/4-2n4sAJams/maxresdefault.jpg)
                                      Fig.6 wireless Multipurpose Agriculture Robot[10]
 
-link of the video : https://www.youtube.com/watch?v=4-2n4sAJams
+This robot design for to reduse the labour and save the money.
+
+Features of the robot are:
+Automatic Seeding,
+Automatic obstracle Cutting,
+Fertilizer,
+temperature sensing,
+water storing,
+solar power operated,
+360 degree rotate. [41]
+
+ [Wireless Multipurpose Agriculture Robot](https://www.youtube.com/watch?v=4-2n4sAJams)[41]
 
 ## Few DIY Projects are:
 ### DIY-1:
@@ -481,3 +494,6 @@ References:
 39.Retrieved from https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQlFM39XPV-sh5rxFr43dB2kxWocC10v6XNxZoireAanjkG5srOlYK7qtLrucdo-04PXC01uZ5PRnM&usqp=CAc
 
 40.Retrieved from https://www.machinenmotor.com/details/tractor-driven-automatic-seed-cum-fertilizer-drill-0918vdb-31746-mahabubnagar-hyderabad/?gclid=CjwKCAiAv9riBRANEiwA9Dqv1TJRgohxLazhQM6kySN-b1EQ1GKE9zSRz6gws2gbyXj2IyeKyaIvABoC7nIQAvD_BwE
+
+41.Tech-Work.(Published on Apr 26, 2016).Wireless Multipurpose Agriculture Robot.
+  Retrieved from https://www.youtube.com/watch?v=4-2n4sAJams
