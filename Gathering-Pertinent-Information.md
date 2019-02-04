@@ -61,7 +61,7 @@ The Discovery of Agriculture is the first big step towards civilized life, advan
 ### Solution-6:
 
 ![fig.4](https://i.ytimg.com/vi/4-2n4sAJams/maxresdefault.jpg)
-                                     Fig.6 wireless Multipurpose Agriculture Robot[10]
+                                        Fig.6 wireless Multipurpose Agriculture Robot[10]
 
 This robot design for to reduse the labour and save the money.
 
@@ -129,9 +129,11 @@ WORKING:
 The way that this robot is working is that it engages the seed spreader, travels towards the far fence, and counts the number of motor rotations it takes to get there. Once it is within a few inches of the wall, it turns right and travels about a foot and a half (disengaging the seed spreader). It then turns right again and travels back across the lawn (engaging the seed spreader). However, since there is no longer a wall to sense, the robot counts the number of motor rotations and travels back the same distance it traveled towards the wall. When it gets back to this side, it turns left, travels about a foot and a half (disengaging the seed spreader), turns left again (engaging the seed spreader), and then repeats the routine. The routine is repeated until it turns to the side and encounters the side wall within a foot's distance (or so).[12]
 
 ### DIY-2:
+
 SONIC SEED SOWER:
+
 ![Sonic seed sower](https://cdn.instructables.com/FA7/0T3R/G4E0XW8A/FA70T3RG4E0XW8A.LARGE.jpg)
- Fig.8 Sonic seed sower [13]
+       Fig.8 Sonic seed sower [13]
 
 Components of Sonic Seed Sower are:
 1) A Sonicare or other sonic type toothbrush (You may be able to use other types of electric toothbrushes or a Sonicare)
@@ -210,7 +212,7 @@ Mount the drivers on the CNC shield, and then place the Shield on the arduino un
 HAND HELD SEED SOWER:
 
 ![Hand held seed sower](https://i.ytimg.com/vi/vVjUsMVQpBc/maxresdefault.jpg)
-  Fig.10 Hand held seed sower  [17]
+        Fig.10 Hand held seed sower  [17]
 
 Components:
 
@@ -233,7 +235,7 @@ Procedure to make hand held seed sower is:
 FOUR-ROW PINPOINT SEEDER:
 ![Four-row pinpoint seeder](https://www.smallfarmtools.com/image/cache/data/fst_t-453-08_four_row_pinpoint_seeder-500x500.jpg)
 
-  Fig.11 Four-Row Pinpoint Seeder [19]
+      Fig.11 Four-Row Pinpoint Seeder [19]
 
 It is an excellent tool for greenhouse planting. The Four-Row Pinpoint Seeder can be used to plants four rows 2-1/4" apart, or, optionally, two rows 4-1/2" apart or two rows 6-3/4" apart.It is designed to be pulled and built to last longer. Handle is included and comes standard with four seed-hole-size dimples, appropriate for small- to medium-size seed, so that you can efficiently plant tiny seeds with pinpoint accuracy.
 
@@ -244,7 +246,7 @@ It is an excellent tool for greenhouse planting. The Four-Row Pinpoint Seeder ca
 
 ![Bike planter](https://i.ytimg.com/vi/qESUwk3aMLQ/hqdefault.jpg)
 
-  Fig.12 Bike planter [21]
+      Fig.12 Bike planter [21]
 
 Working and its procedure:
 
@@ -255,7 +257,7 @@ It is driven backward and upside down so that the transmission can work properly
 ### DIY-7:
 
 ![Seed sower](http://worldbookandnews.com/wp-content/uploads/2017/09/garden-seed-planter-seed-planter-for-tractor-.jpg)
-                     Fig.13 Seed sower    [23]
+                       Fig.13 Seed sower    [23]
 
 [Seed sower](https://www.youtube.com/watch?v=xjBDA_Zd9eM&index=4&tlist=PLcOHQtABiWpXMebGwlxNdAVDoYZfwglxs)[24]
 
@@ -273,7 +275,7 @@ The hinges and the funnels were really cheap – and that should have meant the 
 ### DIY-9:
 SOW PERFECT SEEDER:
 ![Sow Perfect Seeder](https://static.wixstatic.com/media/5d18cf_4fd8375396f34e4aa143da7bb8b98c62~mv2.jpg)
-         Fig.15 Sow Perfect Seeder [27]
+             Fig.15 Sow Perfect Seeder [27]
 
 The "Sow Perfect Seeder" is a new precision seeding  tool for Home gardeners planting all types of seed in gardens, used by Organic growers utilizing pelleted or un pelleted seed .  Can be used in greenhouse applications for seed starting on vegetables like broccoli, tomatoes, cabbage, flowers like portulaca. Helps handling small seeds. Proper spacing of seeds in gardens and trays. Helps start seedlings. Does the work of commercial type seeders without high cost. Easy to use seeder. Best way on earth to sow small seeds.
 
