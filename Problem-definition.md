@@ -19,7 +19,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 |8|What should be the maximum cost the bot?|Rs.4000/-|establish constraints|
 |9|What should be the weight of the bot?|Not more then 3kg|establish constraints|
 |10|What should be the dimensions of the bot?|Maximum dimenions should be (45X30X25)cm |establish constraints|
-|11|How many types of seeds the bot should store?|two types|establish constraints|
+|11|How many types of seeds the bot should store?|one type|establish constraints|
 |12|How many seeds should the bot store?|500 seeds|establish constraints|
 |13|What it must do when it encounters the obstacles?|It should give signal|establish functions|
 |14|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
@@ -61,19 +61,20 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 
 ## Objectives in descending order:
 
-1.Sensing obstacles 
+1.Accuracy
 
-2.Sowing seeds at specific distance between the two successive seeds.
+2.Sensitive to obstacles
 
-3.Follows pre-programmed path
+3.User friendly
 
-4.User friendly
+4.Portable
 
-5.Speed 
+5.Rugged .
+
 
 ## PROBLEM DEFINITION VERSION 1.1:
 
-Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.
+Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.
 
 ## Constraints:
 
@@ -90,10 +91,13 @@ Design a seed sowing bot which senses the obstacles,follows pre-programmed path,
   width : 30 cm
       
   height: 25 cm
+5.Storage of seeds(quantity):500
+
+6.Types of seeds to be stored: 1 type
 
 ## PROBLEM DEFINITION VERSION 1.2:
 
-Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more than 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm.
+Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more than 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm and it should store 1 type of seed and number of seeds to be store is 500.
 
 ## FUNCTIONS :
 
@@ -109,7 +113,9 @@ Design a seed sowing bot which senses the obstacles,follows pre-programmed path,
 
 6.It should give the signal after the completion of the task
 
+7.It should spray fertilizer after sowing the seed
+
 
 ## PROBLEM DEFINITION VERSION 1.3:
 
-Design a seed sowing bot which senses the obstacles,follows pre-programmed path,user friendly and must cover the required amount of area in specific amount of time.It must sow the seeds at a specific distance between them.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm.It should dig the soil,sow,cover the seeds with soil and water them.It should give the signal whenever it encounters the obstacles and also after the completion of the task.
+Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm and it should store 1 type of seed and number of seeds to be store is 500.It should dig the soil,sow,cover the seeds with soil and water them.It should give the signal whenever it encounters the obstacles and also after the completion of the task.It should spray fertilizer after sowing the seed.
