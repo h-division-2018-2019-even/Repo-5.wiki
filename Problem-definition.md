@@ -12,7 +12,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 |1|Should the bot needs to store the seeds?|Yes,it should|establish objectives|
 |2|Should the bot be sensitive to the obstacles?|Yes,it should|establish objectives|
 |3|What level of accessibility is desired?|Should be easily accessible by the farmer |establish objectives|
-|4|Do you want the bot to spray fertilizers as well?|Yes,it should |establish objectives|
+|4|Should the bot carried anywhere easily?|Yes,it should |establish objectives|
 |5|Should the bot be rugged in nature?|Yes,it should|establish objectives|
 |6|How much area should it cover in a run?|It should run for 100 m^2|establish constraints|
 |7|For how many hours it should run?|It should run for 3hours|establish constraints|
@@ -26,7 +26,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 |15|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
 |16|Should the bot able to water the seeds?|Yes,it should|establish functions|
 |17|Should the bot able to dig the soil?|Yes,it should|establish functions|
-
+|18|Do you want the bot to spray fertilizers as well?|Yes,it should |establish functions|
 ## Table 2.:Survey and Requirements
 
 |From survey|Requriments|
@@ -39,25 +39,25 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 
 ### OBJECTIVES:
 
-1.
+1.Accuracy
 
-2.Sensing obstacles
+2.Sensitive to obstacles
 
 3.User friendly
 
-4.Pre-programmed path
+4.Portable
 
-5.Sowing seeds at specific distance between them.
+5.Rugged.
 
 ### Table.3 Pair-wise chart 
 
-|Objectives|speed|sensing obstacles|user friendly|pre-programmed path|distance between seeds|
+|Objectives|Rugged|Sensitive to obstacles|User-friendly|Portable|Accuracy|
 |----------|-----|-----------------|-------------|-------------------|----------------------|
-|speed|***|0|0|0|0|
-|sensing obstacles|1|***|1|1|1|
-|user friendly|1|0|***|0|0|
-|pre-programmed path|0|1|0|***|1|
-|distance between seeds|1|0|1|1|***|
+|Rugged|***|0|0|0|0|
+|Sensitive to obstacles|1|***|1|1|1|
+|User-friendly|1|0|***|0|0|
+|Portable|0|1|0|***|1|
+|Accuracy|1|0|1|1|***|
 
 ## Objectives in descending order:
 
