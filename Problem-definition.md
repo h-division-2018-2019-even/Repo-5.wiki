@@ -2,7 +2,7 @@
 Mrs.Neha
 
 ## Ensemble:
-Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
+Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 
 
    ## Table.1: Questions which helps to design our model
@@ -19,11 +19,13 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 |8|What should be the maximum cost the bot?|Rs.4000/-|establish constraints|
 |9|What should be the weight of the bot?|Not more then 3kg|establish constraints|
 |10|What should be the dimensions of the bot?|Maximum dimenions should be (45X30X25)cm |establish constraints|
-|11|What it must do when it encounters the obstacles?|It should give signal|establish functions|
-|12|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
-|13|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
-|14|Should the bot able to water the seeds?|Yes,it should|establish functions|
-|15|Should the bot able to dig the soil?|Yes,it should|establish functions|
+|11|How many types of seeds the bot should store?|two types|establish constraints|
+|12|How many seeds should the bot store?|500 seeds|establish constraints|
+|13|What it must do when it encounters the obstacles?|It should give signal|establish functions|
+|14|What it must do after the completion of the task?|Give the signal that the task is over|establish functions|
+|15|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
+|16|Should the bot able to water the seeds?|Yes,it should|establish functions|
+|17|Should the bot able to dig the soil?|Yes,it should|establish functions|
 
 ## Table 2.:Survey and Requirements
 
@@ -37,7 +39,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859)
 
 ### OBJECTIVES:
 
-1.Speed
+1.
 
 2.Sensing obstacles
 
