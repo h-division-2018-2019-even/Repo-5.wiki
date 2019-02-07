@@ -54,10 +54,10 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 |Objectives|Rugged|Sensitive to obstacles|User-friendly|Portable|Accuracy|
 |----------|-----|-----------------|-------------|-------------------|----------------------|
 |Rugged|***|0|0|0|0|
-|Sensitive to obstacles|1|***|1|1|1|
+|Sensitive to obstacles|1|***|1|1|0|
 |User-friendly|1|0|***|0|0|
-|Portable|0|1|0|***|1|
-|Accuracy|1|0|1|1|***|
+|Portable|1|0|0|***|0|
+|Accuracy|1|1|1|1|***|
 
 ## Objectives in descending order:
 
