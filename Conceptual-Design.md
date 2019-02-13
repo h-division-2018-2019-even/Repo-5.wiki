@@ -1,14 +1,26 @@
 
 ##  Black Box Representation:
 ##  List Of Main Functions Of A System:
-  
+ 1.  Check for the presence of seeds, water and fertilizer.
+ 2.  Signal if any of the containers containing seeds, water and fertilizer is empty.
+ 3.  Stores seeds, water and fertilizers.
+ 4.  Signals the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
+ 5.  Dig the soil.
+ 6.  Sow the seeds.
+ 7.  Water the soil.
+ 8.  Sprinkle fertilizer after watering the soil.
+ 9.  Cover the seeds with soil.
+ 10. Detection of the obstacle.
+ 11. Signal after the completion of the process.
+
+
 
 ## User Interaction-System Behaviour Table:
 |            User Action        |          System Behaviour        |
 |-------------------------------|----------------------------------|
 |Turn on the bot|-|
-|-|Sense for the presence seeds, water and fertilizer|
-|-|Prompt if any of the containers are empty|
+|-|Check for the presence seeds, water and fertilizer|
+|-|Prompt if any of the containers containing seeds, water and fertilizer is empty|
 |Loading of seeds, water and fertilizer if needed|-|
 |-|Accepts seeds, water and fertilizers|
 |-|Stores seeds, water and fertilizers|
