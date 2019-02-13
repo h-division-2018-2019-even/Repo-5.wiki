@@ -1,7 +1,9 @@
 
 ##  Black Box Representation:
+##  List Of Main Functions Of A System:
+  
 
-## User-System interface:
+## User Interaction-System Behaviour Table:
 |            User Action        |          System Behaviour        |
 |-------------------------------|----------------------------------|
 |Turn on the bot|-|
