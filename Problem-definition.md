@@ -101,21 +101,20 @@ Design a seed sowing bot which sows seeds with accuracy,should be sensitive to t
 
 ## FUNCTIONS :
 
-1.It should dig the soil
+ 1.It should check for the presence of seeds, water and fertilizer.
+ 2.It should signal if any of the containers containing seeds, water and fertilizer is empty.
+ 3.It should store seeds, water and fertilizers.
+ 4.It should signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
+ 5.It should dig the soil.
+ 6.It should sow the seeds.
+ 7.It should water the soil.
+ 8.It should sprinkle fertilizer after watering the soil.
+ 9.It should cover the seeds with soil.
+ 10.It should detect of the obstacle.
+ 11.It should signal after the completion of the process.
 
-2.It should sow the seeds
-
-3.It should cover the seeds with soil
-
-4.It should water the seeds
-
-5.It should give the signal when it encounters the obstacle
-
-6.It should give the signal after the completion of the task
-
-7.It should spray fertilizer after sowing the seed
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
 
-Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm and it should store 1 type of seed and number of seeds to be store is 500.It should dig the soil,sow,cover the seeds with soil and water them.It should give the signal whenever it encounters the obstacles and also after the completion of the task.It should spray fertilizer after sowing the seed.
+Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm and it should store 1 type of seed and number of seeds to be store is 500.It should check for the presence of seeds, water and fertilizer.It should signal if any of the containers containing seeds, water and fertilizer is empty.It should store seeds, water and fertilizers.It should signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.It should dig the soil,sow,cover the seeds with soil and water them.It should detect the obstacles and signal and even signal after the completion of the process.It should spray fertilizer after sowing the seed.
