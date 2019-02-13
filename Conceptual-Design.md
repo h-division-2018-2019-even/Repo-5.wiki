@@ -1,10 +1,12 @@
 
 ##  Black Box Representation:
+
+
 ##  List Of Main Functions Of A System:
  1.  Check for the presence of seeds, water and fertilizer.
  2.  Signal if any of the containers containing seeds, water and fertilizer is empty.
- 3.  Stores seeds, water and fertilizers.
- 4.  Signals the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
+ 3.  Store seeds, water and fertilizers.
+ 4.  Signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
  5.  Dig the soil.
  6.  Sow the seeds.
  7.  Water the soil.
@@ -40,4 +42,19 @@
 |Turns off the bot|-|
 |-|Gets turned off|
 |Goes home happily|-|
-## 
+
+## Functional Tree:
+
+
+##  Glass Box Representation:
+
+
+
+## Morphological Chart:
+
+
+## Concept Designs:
+
+
+
+
