@@ -15,8 +15,6 @@
  10. Detection of the obstacle.
  11. Signal after the completion of the process.
 
-
-
 ## User Interaction-System Behaviour Table:
 |            User Action        |          System Behaviour        |
 |-------------------------------|----------------------------------|
@@ -45,16 +43,32 @@
 
 ## Functional Tree:
 
+![capture](https://user-images.githubusercontent.com/47279973/52769741-34f0e000-3057-11e9-81d6-04347977dea6.PNG)
 
 ##  Glass Box Representation:
 
-
+![capture2](https://user-images.githubusercontent.com/47279973/52769846-8e590f00-3057-11e9-9a6d-b28f6f03d019.PNG)
 
 ## Morphological Chart:
 
+![whatsapp image 2019-02-13 at 19 53 09](https://user-images.githubusercontent.com/47279973/52769936-d415d780-3057-11e9-93c3-9bc90daa70d7.jpeg)
 
 ## Concept Designs:
 
+## 1.
 
+![capture3](https://user-images.githubusercontent.com/47279973/52770397-fb20d900-3058-11e9-8919-f971fa583b2f.PNG)
+
+## 2.
+
+![whatsapp image 2019-02-13 at 23 59 31](https://user-images.githubusercontent.com/47279973/52770171-67e7a380-3058-11e9-9dd3-d6a7e6ec4c74.jpeg)
+
+## 3.
+
+![whatsapp image 2019-02-13 at 23 59 33](https://user-images.githubusercontent.com/47279973/52770218-80f05480-3058-11e9-93d2-c2dc9488d13b.jpeg)
+
+## 4.
+
+![whatsapp image 2019-02-13 at 22 34 06](https://user-images.githubusercontent.com/47279973/52770245-8fd70700-3058-11e9-9109-c3aa41034f78.jpeg)
 
 
