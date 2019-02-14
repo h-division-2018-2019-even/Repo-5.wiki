@@ -1,6 +1,7 @@
 
 ##  Black Box Representation:
 
+![capture](https://user-images.githubusercontent.com/46991388/52772418-6c16bf80-305e-11e9-9462-a98c426f459c.PNG)
 
 ##  List Of Main Functions Of A System:
  1.  Check for the presence of seeds, water and fertilizer.
