@@ -4,17 +4,15 @@
 ![capture](https://user-images.githubusercontent.com/46991388/52772418-6c16bf80-305e-11e9-9462-a98c426f459c.PNG)
 
 ##  List Of Main Functions Of A System:
- 1.  Check for the presence of seeds, water and fertilizer.
- 2.  Signal if any of the containers containing seeds, water and fertilizer is empty.
- 3.  Store seeds, water and fertilizers.
- 4.  Signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
- 5.  Dig the soil.
- 6.  Sow the seeds.
- 7.  Water the soil.
- 8.  Sprinkle fertilizer after watering the soil.
- 9.  Cover the seeds with soil.
- 10. Detection of the obstacle.
- 11. Signal after the completion of the process.
+ 
+
+ 1.  Dig the soil.
+ 2.  Sow the seeds.
+ 3.  Water the soil.
+ 4.  Sprinkle fertilizer after watering the soil.
+ 5.  Cover the seeds with soil.
+ 6. Detection of the obstacle.
+ 7. Signal after the completion of the process.
 
 ## User Interaction-System Behaviour Table:
 |            User Action        |          System Behaviour        |
