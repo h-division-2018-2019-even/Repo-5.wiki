@@ -3,11 +3,11 @@
 
 |sl no|Objectives|Weightage|
 |-----|----------|---------|
-|1|Accuracy|7|
-|2|Sensitive to obstacles|8|
-|3|User friendly|4|
+|1|Accuracy|9|
+|2|Sensitive to obstacles|7|
+|3|User friendly|6|
 |4|Portable|5|
-|5|Rugged|6|
+|5|Rugged|4|
 
 ## PUGH chart
 
@@ -51,3 +51,18 @@
 ||User friendly|+| simple design and easy to use|
 ||Portable|0|almost same weight |
 ||Rugged|+| almost same|
+
+##Selected Design
+
+![whatsapp image 2019-02-17 at 09 24 51 1](https://user-images.githubusercontent.com/47279973/52918156-153d0e80-331a-11e9-8be6-1d61417482d4.jpeg)
+
+
+##Clustering of functions and sub-functions into subsystems in glass-box/functional tree
+
+![capture](https://user-images.githubusercontent.com/47279973/52918281-35b99880-331b-11e9-84fd-88e4197a6fef.PNG)
+
+![capture1](https://user-images.githubusercontent.com/47279973/52918289-45d17800-331b-11e9-9763-becc1b6c3595.PNG)
+
+![capture2](https://user-images.githubusercontent.com/47279973/52918296-5a157500-331b-11e9-9293-c69083dff050.PNG)
+
+![capture3](https://user-images.githubusercontent.com/47279973/52918302-6994be00-331b-11e9-8461-32d66e12bcfb.PNG)
