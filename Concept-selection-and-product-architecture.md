@@ -11,7 +11,7 @@
 
 ## PUGH chart
 
-|objectives|weightages|Design 1|Design 2|Design 3|Design 4|
+|objectives|weightages|Design idea  1|Design idea 2|Design idea 3|Design idea 4|
 |----------|----------|--------|--------|--------|--------|
 |Accuracy|7|Datum|0|-| |
 |Sensitive to obstacles|8|Datum|-|+| |
@@ -21,3 +21,16 @@
 |+ score|***|0|4|22| |
 |- score|***|0|-13|-7| |
 |Total|***|0|-9|15| |
+
+## The selected design is **Design idea 3**
+
+## Justification
+
+|Design idea No|objective|Score given|Justification|
+|--------------|---------|-----------|-------------|
+|1|Accuracy|0|Design idea No 1 is selected as datum|
+| |Sensitive to obstacles|0|Design idea No 1 is selected as datum|
+||User friendly|0|Design idea No 1 is selected as datum|
+||Portable|0|Design idea No 1 is selected as datum|
+||Rugged|0|Design idea No 1 is selected as datum|
+
