@@ -45,4 +45,9 @@
 ||User friendly|++|easy to understand the mechanism and to use|
 ||Portable|0|almost same weight |
 ||Rugged|+|more rugged|
-
+||
+|4|Accuracy|0|same level of accuracy|
+| |Sensitive to obstacles|0|same level of sensing ability |
+||User friendly|+| simple design and easy to use|
+||Portable|0|almost same weight |
+||Rugged|+| almost same|
