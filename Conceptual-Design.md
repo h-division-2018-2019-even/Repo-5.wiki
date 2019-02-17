@@ -57,50 +57,42 @@
 ## 1.
  ### Features:
 
-*Helical gear mechanism for sowing the seeds
+*Helical gear mechanism, run by stepper motors, for sowing the seeds
 
-*Screw mechanism for fertilizer disposal
+*Belted wheels used for movement
 
-*Link chain for covering the seeds
+*Electromagnet controlled flap  for watering the seeds
 
-*Piston used for water sprinkling
-
-*Ultrasonic sensor for sensing the obstacles
+*Conveyor used for fertiliser application 
 
 
-![capture3](https://user-images.githubusercontent.com/47279973/52770397-fb20d900-3058-11e9-8919-f971fa583b2f.PNG)
+![whatsapp image 2019-02-17 at 09 24 51 2](https://user-images.githubusercontent.com/47279973/52917989-934be600-3317-11e9-8c2c-af88b00a6807.jpeg)
+
 
 ## 2.
  ### Features:
 
-*Screw mechanism with DC motor for digging the soil
+*Wheels used for movement
 
-*Gravity feed is used for fertilizer dropping
+*Helical rotor connected with wheels  used for fertiliser dropping
 
-*Pipette mechanism for water sprinkling
+*Stepper controlled wheel used for seed dropping
 
-*Claws used for covering the seeds with soil
-
-*IR sensor used for sensing obstacles
-
-*LEDs used for signalling
+*Stepper controlled tap mechanism used for watering
 
 
-![whatsapp image 2019-02-13 at 23 59 31](https://user-images.githubusercontent.com/47279973/52770171-67e7a380-3058-11e9-9dd3-d6a7e6ec4c74.jpeg)
+![whatsapp image 2019-02-17 at 09 24 51 1](https://user-images.githubusercontent.com/47279973/52917996-a8c11000-3317-11e9-818c-42e9ad5009e7.jpeg)
 
 ## 3.
  ### Features:
 
-*Gear mechanism for sowing seeds
+*DC motor drill used for drilling hole
 
-*Horizontal helical gear mechanism for fertilizer dropping
+*Stepper controlled tap mechanism used for dropping of seeds, water and fertiliser into the drilled hole
 
-*Angular digger and angular closer 
+*Track and wheels used for movement
 
-*IR sensor used for sensing obstacles
-
-
-![whatsapp image 2019-02-13 at 23 59 33](https://user-images.githubusercontent.com/47279973/52770218-80f05480-3058-11e9-93d2-c2dc9488d13b.jpeg)
+![whatsapp image 2019-02-17 at 09 24 51](https://user-images.githubusercontent.com/47279973/52918001-c2625780-3317-11e9-9e0a-c169a2740f03.jpeg)
 
 ## 4.
  ### Features:
