@@ -33,4 +33,16 @@
 ||User friendly|0|Design idea No 1 is selected as datum|
 ||Portable|0|Design idea No 1 is selected as datum|
 ||Rugged|0|Design idea No 1 is selected as datum|
+||
+|2|Accuracy|0|Almost same level of accuracy|
+| |Sensitive to obstacles|-|low level of sensing ability|
+||User friendly|+|better and easy to use|
+||Portable|-|slightly heavier |
+||Rugged|0|same level of rugged|
+||
+|3|Accuracy|-|low level of accuracy|
+| |Sensitive to obstacles|+|more sensitive to obstacles|
+||User friendly|++|easy to understand the mechanism and to use|
+||Portable|0|almost same weight |
+||Rugged|+|more rugged|
 
