@@ -13,14 +13,14 @@
 
 |objectives|weightages|Design idea  1|Design idea 2|Design idea 3|Design idea 4|
 |----------|----------|--------|--------|--------|--------|
-|Accuracy|7|Datum|0|-| |
-|Sensitive to obstacles|8|Datum|-|+| |
-|User friendly|4|Datum|+|++||
-|Portable|5|Datum|-|0||
-|Rugged|6|Datum|0|+| |
-|+ score|***|0|4|22| |
-|- score|***|0|-13|-7| |
-|Total|***|0|-9|15| |
+|Accuracy|7|Datum|0|-|0 |
+|Sensitive to obstacles|8|Datum|-|+| 0|
+|User friendly|4|Datum|+|++|+|
+|Portable|5|Datum|-|0|0|
+|Rugged|6|Datum|0|+|+ |
+|+ score|***|0|4|22| 10|
+|- score|***|0|-13|-7|0 |
+|Total|***|0|-9|15|10 |
 
 ## The selected design is **Design idea 3**
 
