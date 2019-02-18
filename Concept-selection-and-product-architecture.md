@@ -70,6 +70,7 @@
 ##Sub-system Interaction:
 
 ###Sub System 1:User interface
+
 |-|Movement|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
 |-|--------|------------------|---------------|-----------|-------------------------------|
 |Energy Interaction|0|0|0|0|0|
@@ -78,6 +79,7 @@
 |Spatial Interaction|0|0|0|0|0|
 
 ###Sub System 2:Movement
+
 |-|User Interface|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
 |-|--------------|------------------|---------------|-----------|-------------------------------|
 |Energy Interaction|0|0|1|0|1|
@@ -86,6 +88,7 @@
 |Spatial Interaction|0|1|0|0|1|
 
 ###Sub System 3: Obstacle Detection
+
 |-|Movement|User Interface|Soil Management|Seed sowing|Water and fertiliser sprinkling|
 |-|--------|--------------|---------------|-----------|-------------------------------|
 |Energy Interaction|1|0|0|0|1|
@@ -94,6 +97,7 @@
 |Spatial Interaction|1|0|0|0|1|
 
 ###Sub System 4:Soil Management
+
 |-|Movement|Obstacle detection|User Interface|Seed sowing|Water and fertiliser sprinkling|
 |-|--------|------------------|--------------|-----------|-------------------------------|
 |Energy Interaction|1|1|0|0|0|
@@ -102,6 +106,7 @@
 |Spatial Interaction|1|0|0|0|0|
 
 ###Sub System 5:Seed Sowing
+
 |-|Movement|Obstacle detection|Soil Management|User Interface|Water and fertiliser sprinkling|
 |-|--------|------------------|---------------|--------------|-------------------------------|
 |Energy Interaction|0|0|0|0|0|
@@ -110,6 +115,7 @@
 |Spatial Interaction|0|0|0|0|0|
 
 ###Sub System 6:Water and fertiliser sprinkling
+
 |-|Movement|Obstacle detection|Soil Management|Seed sowing|User Interface|
 |-|--------|------------------|---------------|-----------|--------------|
 |Energy Interaction|1|0|0|0|0|
