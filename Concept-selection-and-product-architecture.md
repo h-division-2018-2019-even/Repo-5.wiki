@@ -1,5 +1,5 @@
 
-## Weights assigned to the prioritized objectives
+## Weights assigned to the prioritized objectives:
 
 |sl no|Objectives|Weightage|
 |-----|----------|---------|
@@ -9,7 +9,7 @@
 |4|Portable|5|
 |5|Rugged|4|
 
-## PUGH chart
+## PUGH chart:
 
 |objectives|weightages|Design idea  1|Design idea 2|Design idea 3|Design idea 4|
 |----------|----------|--------|--------|--------|--------|
@@ -24,7 +24,7 @@
 
 ## The selected design is **Design idea 3**
 
-## Justification
+## Justification:
 
 |Design idea No|objective|Score given|Justification|
 |--------------|---------|-----------|-------------|
@@ -52,12 +52,12 @@
 ||Portable|0|almost same weight |
 ||Rugged|+| almost same|
 
-##Selected Design
+## Selected Design:
 
 ![whatsapp image 2019-02-17 at 09 24 51 1](https://user-images.githubusercontent.com/47279973/52918156-153d0e80-331a-11e9-8be6-1d61417482d4.jpeg)
 
 
-##Clustering of functions and sub-functions into subsystems in glass-box/functional tree
+## Clustering of functions and sub-functions into subsystems in glass-box:
 
 ![capture](https://user-images.githubusercontent.com/47279973/52918281-35b99880-331b-11e9-84fd-88e4197a6fef.PNG)
 
@@ -67,9 +67,9 @@
 
 ![capture3](https://user-images.githubusercontent.com/47279973/52918302-6994be00-331b-11e9-8461-32d66e12bcfb.PNG)
 
-##Sub-system Interaction:
+## Sub-system Interaction:
 
-###Sub System 1:User interface
+### Sub System 1: User interface
 
 |-|Movement|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
 |-|--------|------------------|---------------|-----------|-------------------------------|
@@ -78,7 +78,7 @@
 |Material Interaction|0|0|0|0|0|
 |Spatial Interaction|0|0|0|0|0|
 
-###Sub System 2:Movement
+### Sub System 2: Movement
 
 |-|User Interface|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
 |-|--------------|------------------|---------------|-----------|-------------------------------|
@@ -87,7 +87,7 @@
 |Material Interaction|0|0|0|0|0|
 |Spatial Interaction|0|1|0|0|1|
 
-###Sub System 3: Obstacle Detection
+### Sub System 3: Obstacle Detection
 
 |-|Movement|User Interface|Soil Management|Seed sowing|Water and fertiliser sprinkling|
 |-|--------|--------------|---------------|-----------|-------------------------------|
@@ -96,7 +96,7 @@
 |Material Interaction|0|0|0|0|0|
 |Spatial Interaction|1|0|0|0|1|
 
-###Sub System 4:Soil Management
+### Sub System 4: Soil Management
 
 |-|Movement|Obstacle detection|User Interface|Seed sowing|Water and fertiliser sprinkling|
 |-|--------|------------------|--------------|-----------|-------------------------------|
@@ -105,7 +105,7 @@
 |Material Interaction|1|0|0|1|1|
 |Spatial Interaction|1|0|0|0|0|
 
-###Sub System 5:Seed Sowing
+### Sub System 5: Seed Sowing
 
 |-|Movement|Obstacle detection|Soil Management|User Interface|Water and fertiliser sprinkling|
 |-|--------|------------------|---------------|--------------|-------------------------------|
@@ -114,7 +114,7 @@
 |Material Interaction|1|0|1|0|1|
 |Spatial Interaction|0|0|0|0|0|
 
-###Sub System 6:Water and fertiliser sprinkling
+### Sub System 6: Water and fertiliser sprinkling
 
 |-|Movement|Obstacle detection|Soil Management|Seed sowing|User Interface|
 |-|--------|------------------|---------------|-----------|--------------|
