@@ -13,11 +13,11 @@
 
 |objectives|weightages|Design idea  1|Design idea 2|Design idea 3|Design idea 4|
 |----------|----------|--------|--------|--------|--------|
-|Accuracy|7|Datum|0|-|0 |
-|Sensitive to obstacles|8|Datum|-|+| 0|
-|User friendly|4|Datum|+|++|+|
+|Accuracy|9|Datum|0|-|0 |
+|Sensitive to obstacles|7|Datum|-|+| 0|
+|User friendly|6|Datum|+|++|+|
 |Portable|5|Datum|-|0|0|
-|Rugged|6|Datum|0|+|+ |
+|Rugged|4|Datum|0|+|+ |
 |+ score|***|0|4|22| 10|
 |- score|***|0|-13|-7|0 |
 |Total|***|0|-9|15|10 |
@@ -66,3 +66,53 @@
 ![capture2](https://user-images.githubusercontent.com/47279973/52918296-5a157500-331b-11e9-9293-c69083dff050.PNG)
 
 ![capture3](https://user-images.githubusercontent.com/47279973/52918302-6994be00-331b-11e9-8461-32d66e12bcfb.PNG)
+
+##Sub-system Interaction:
+
+###Sub System 1:User interface
+|-|Movement|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
+|-|--------|------------------|---------------|-----------|-------------------------------|
+|Energy Interaction|0|0|0|0|0|
+|Data Interaction|1|1|0|1|1|
+|Material Interaction|0|0|0|0|0|
+|Spatial Interaction|0|0|0|0|0|
+
+###Sub System 2:Movement
+|-|User Interface|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
+|-|--------------|------------------|---------------|-----------|-------------------------------|
+|Energy Interaction|0|0|1|0|1|
+|Data Interaction|1|1|0|1|1|
+|Material Interaction|0|0|0|0|0|
+|Spatial Interaction|0|1|0|0|1|
+
+###Sub System 3: Obstacle Detection
+|-|Movement|User Interface|Soil Management|Seed sowing|Water and fertiliser sprinkling|
+|-|--------|--------------|---------------|-----------|-------------------------------|
+|Energy Interaction|1|0|0|0|1|
+|Data Interaction|1|1|0|1|1|
+|Material Interaction|0|0|0|0|0|
+|Spatial Interaction|1|0|0|0|1|
+
+###Sub System 4:Soil Management
+|-|Movement|Obstacle detection|User Interface|Seed sowing|Water and fertiliser sprinkling|
+|-|--------|------------------|--------------|-----------|-------------------------------|
+|Energy Interaction|1|1|0|0|0|
+|Data Interaction|1|1|0|1|1|
+|Material Interaction|1|0|0|1|1|
+|Spatial Interaction|1|0|0|0|0|
+
+###Sub System 5:Seed Sowing
+|-|Movement|Obstacle detection|Soil Management|User Interface|Water and fertiliser sprinkling|
+|-|--------|------------------|---------------|--------------|-------------------------------|
+|Energy Interaction|0|0|0|0|0|
+|Data Interaction|1|1|0|1|1|
+|Material Interaction|1|0|1|0|1|
+|Spatial Interaction|0|0|0|0|0|
+
+###Sub System 6:Water and fertiliser sprinkling
+|-|Movement|Obstacle detection|Soil Management|Seed sowing|User Interface|
+|-|--------|------------------|---------------|-----------|--------------|
+|Energy Interaction|1|0|0|0|0|
+|Data Interaction|1|1|0|1|1|
+|Material Interaction|0|0|1|0|0|
+|Spatial Interaction|1|0|0|0|0|
