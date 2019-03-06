@@ -78,6 +78,8 @@
 |Material Interaction|0|0|0|0|0|
 |Spatial Interaction|0|0|0|0|0|
 
+The user user interface has to transmit data to and from the movement subsystem in order to start or stop the bot and get notified about the completion of task. It has to transmit data to and from the obstacle detection subsystem n order to notify the user when an obstacle is blocking the path of the bot. It has to perform data interaction with seed, water and fertiliser dispensing subsystems in order to make sure that the materials required to get the bot to work are in place.
+
 ### Sub System 2: Movement
 
 |-|User Interface|Obstacle detection|Soil Management|Seed sowing|Water and fertiliser sprinkling|
@@ -86,6 +88,8 @@
 |Data Interaction|1|1|0|1|1|
 |Material Interaction|0|0|0|0|0|
 |Spatial Interaction|0|1|0|0|1|
+
+The movement subsystem has to interact with the movement subsystem by supplying energy required to dig and cover the soil. It has to interact with the obstacle detection subsystem in order to sense presence of obstacles in its proximity. It has to interact with the seed sowing subsystem to drop seeds at fixed intervals, with water and fertiliser sprinkling subsystem for the same purpose. It further has to interact with the fertiliser dispensing subsystem in order to provide power to the  spinning helical shaft.
 
 ### Sub System 3: Obstacle Detection
 
@@ -122,3 +126,31 @@
 |Data Interaction|1|1|0|1|1|
 |Material Interaction|0|0|1|0|0|
 |Spatial Interaction|1|0|0|0|0|
+
+## Major subsystem divisions to be worked on by divided up teams
+### Movement and Fertiliser dispensing subsystem
+#### Team members:
+1. 
+2.
+#### Description:
+This subsystem consists of two major parts, the movement mechanism which is run by  a DC motor
+and a fertiliser dispensing mechanism which shares the torque produced by the DC motor used for 
+movement of the bot.
+#### Major components required:
+1. Wheels are used for movement
+2. DC motor is required to dun the bot and the fertiliser dispensing system
+3. A flat belt drive is used for transmission of power from the movement subsystem to the fertiliser dispensing subsystem
+4. A container made of acrylic sheets for storage of fertiliser
+5. A helical rotating shaft that dispenses the fertiliser
+### Seed and water dispensing subsystem
+#### Team members:
+1.
+2.
+#### Description
+This subsystem consists of two major parts, the seed dispensing subsystem in which a rotor provided with cups is used to dispense the seeds and a water spraying subsystem in which a tap mechanism will be used to spray water at marked intervals.
+#### Major components required:
+1. Seed container made of acrylic sheets
+2. Seed dispensing wheel fitted with cups to dispense the seeds
+3. Stepper motor used for rotating the seed dispensing wheel
+4. Water tank
+5. 
