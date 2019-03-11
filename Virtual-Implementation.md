@@ -50,3 +50,4 @@
  |10|LED|-|Red,Green,Blue Colours|2|-|
  |11|Jumper wires|-|MM,MF,FF|10 each|-|
  |12|Bredboard|-| |1|-|
+ |13|Seed sowing wheel|-|-|1|-|
