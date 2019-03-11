@@ -20,11 +20,11 @@
  |04|Plough|-| |1|fixing with the base|
  |05|Coverer|-| |1|fixing with the base|
  |06|Helical Gear|-| |1|fixing with fertilizer storage wall|
- |07|Fertilizer Storer|Acrylic sheet| |1|cutting bending and joining|
- |08|Base(platform)|Acrylic sheet| |1|cutting bending and joining|
+ |07|Fertilizer Storer|Acrylic s|cutting bending and joining|
  |09|Outer Part|Acrylic sheet| |1|cutting bending and joining|
  |10|Transistor|-|NPN (BC337)|1|-|
- |11|Resistor|-|1k ohm|1|-|
+ heet| |1|cutting bending and joining|
+ |08|Base(platform)|Acrylic sheet| |1|11|Resistor|-|1k ohm|1|-|
  |12|Resistor|-|10k ohm|1|-|
  |13|Diode Rectifier|-|1A,50V|1|-|
  |14|N Channel Mosfet|-|60V,30A|-|
@@ -34,3 +34,19 @@
  |18|Relay Module|-| |1|-|
  |19|Jumper wires|-|MM,MF,FF|10 each|-|
  |20|Bredboard|-| |1|-|
+
+### Seed Sowing and Watering:
+ |Sl.No.|Part Name| Material to be used|Description of the part|Quantity required|Fabrication process(if needed)|
+ |------|---------|--------------------|-----------------------|-----------------|------------------------------|
+ |01|Seed Dropper|Small Reduction Stepper Motor| 5V DC |1|-|
+ |02|Easy Driver(stepper motor driver)|-| |1|-|
+ |03|Seed Storer|-|Acrylic sheet| |1|cutting bending and joining|
+ |04|Water Storer|-|Acrylic sheet| |1|cutting bending and joining|
+ |05|Submersible water pump|-| |1|-|
+ |06|HX711 Weight Sensor|-| |1|-|
+ |07|Resistor|-|10k ohm|1|-|
+ |08|N Channel Mosfet|-|60V,30A|1|-|
+ |09|IR Sensor|-| |2|-|
+ |10|LED|-|Red,Green,Blue Colours|2|-|
+ |11|Jumper wires|-|MM,MF,FF|10 each|-|
+ |12|Bredboard|-| |1|-|
