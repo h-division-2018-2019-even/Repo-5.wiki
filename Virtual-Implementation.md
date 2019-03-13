@@ -20,7 +20,7 @@
  |04|Plough|-|-|1|fixing with the base|
  |05|Coverer|-|-|1|fixing with the base|
  |06|Helical Gear|-|-|1|fixing with fertilizer storage wall|
- |07|Fertilizer Storer|Acrylic sheet|Tough,high strength,(10*10*10)cm |1|cutting bending and joining|
+ |07|Fertilizer Storer|Acrylic sheet|Tough,high strength|1|cutting bending and joining|
  |08|Base(platform)|Acrylic sheet|Tough,high strength |1|cutting bending and joining|
  |09|Outer Part|Acrylic sheet|Tough,high strength |1|cutting bending and joining|
  |10|Transistor|-|NPN (BC337)|1|-|
