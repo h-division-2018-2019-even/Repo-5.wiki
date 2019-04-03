@@ -64,7 +64,7 @@
 ## 3D Model
 
 ## Flow Chart
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/47279973/55503371-22188600-566c-11e9-9981-8ba49026043d.png)
+![Untitled Diagram (2)](https://user-images.githubusercontent.com/47279973/55503595-9b17dd80-566c-11e9-9c90-b71d6366bcbe.png)
 
 ## Circuit Diagram
 ![agdfggdfga](https://user-images.githubusercontent.com/47279973/54312934-2538cd00-45fe-11e9-878d-92ff146e5007.PNG)
