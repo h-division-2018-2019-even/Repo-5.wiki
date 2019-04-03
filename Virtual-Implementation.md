@@ -4,11 +4,10 @@
 
 ## Flow Chart:
 ### Movement and fertiliser subsystem
-![MovementFC1](https://user-images.githubusercontent.com/47279973/54310988-b0fc2a80-45f9-11e9-9992-ee58d84cba9a.PNG)
+![SS1](https://user-images.githubusercontent.com/47279973/55503199-d9f96380-566b-11e9-99e4-ade8306ca640.PNG)
 
 ### Seed dropping and watering subsystem
-![SeedSowingFC1](https://user-images.githubusercontent.com/47279973/54311039-c83b1800-45f9-11e9-9f14-54c951b32d8a.PNG)
-
+![SS2](https://user-images.githubusercontent.com/47279973/55503251-ed0c3380-566b-11e9-8149-a67dd29406c8.PNG)
 
 ## Circuit Diagrams:
 ### Movement and fertiliser subsystem
@@ -65,7 +64,7 @@
 ## 3D Model
 
 ## Flow Chart
-![Untitled Diagram](https://user-images.githubusercontent.com/47279973/54312721-a0e64a00-45fd-11e9-891a-98f7ff054ca9.png)
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/47279973/55503371-22188600-566c-11e9-9981-8ba49026043d.png)
 
 ## Circuit Diagram
 ![agdfggdfga](https://user-images.githubusercontent.com/47279973/54312934-2538cd00-45fe-11e9-878d-92ff146e5007.PNG)
