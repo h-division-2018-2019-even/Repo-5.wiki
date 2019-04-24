@@ -26,7 +26,6 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 |15|Should the bot able to cover the seeds with soil after sowing them?|Yes,it should|establish functions|
 |16|Should the bot able to water the seeds?|Yes,it should|establish functions|
 |17|Should the bot able to dig the soil?|Yes,it should|establish functions|
-|18|Do you want the bot to spray fertilizers as well?|Yes,it should |establish functions|
 ## Table 2.:Survey and Requirements
 
 |From survey|Requriments|
@@ -35,7 +34,7 @@ Abhishek saurabh(812), Aditi Hegde(815), Anjali(838), Amar.G.M(859).
 |use of microcontroller|Arduino mega 2560|
 |Digging the soil|Use of dc motor|
 |Watering the seeds|Water storage tank|
-|Sowing the one seed at once|Use of stepper motor| 
+|Sowing the one seed at once|Use of DC motor| 
 
 ### OBJECTIVES:
 
@@ -115,16 +114,14 @@ Design a seed sowing bot which sows seeds with accuracy,should be sensitive to t
 
  7.It should water the soil.
 
- 8.It should sprinkle fertilizer after watering the soil.
+ 8.It should cover the seeds with soil.
 
- 9.It should cover the seeds with soil.
+ 9.It should detect of the obstacle.
 
- 10.It should detect of the obstacle.
-
- 11.It should signal after the completion of the process.
+ 10.It should signal after the completion of the process.
 
 
 
 ## PROBLEM DEFINITION VERSION 1.3:
 
-Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm and it should store 1 type of seed and number of seeds to be store is 500.It should check for the presence of seeds, water and fertilizer.It should signal if any of the containers containing seeds, water and fertilizer is empty.It should store seeds, water and fertilizers.It should signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.It should dig the soil,sow,cover the seeds with soil and water them.It should detect the obstacles and signal and even signal after the completion of the process.It should spray fertilizer after sowing the seed.
+Design a seed sowing bot which sows seeds with accuracy,should be sensitive to the obstacles.It must be user-friendly, portable and rugged in nature.It must run for at least 3 hours and should not cost more then Rs.4000/-.It should not weight more then 3kgs and the maximum dimensions of the bot must be of length-45cm, width-30cm, height-25cm and it should store 1 type of seed and number of seeds to be store is 500.It should store seeds and water.It should signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.It should dig the soil,sow,cover the seeds with soil and water them.It should detect the obstacles and signal and even signal after the completion of the process.
