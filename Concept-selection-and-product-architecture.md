@@ -135,7 +135,7 @@ The seed sowing subsystem needs data interaction with the movement subsystem and
 It interacts with the movement subsystem and obstacle detection subsystem in order to to stop the bot when an obstacle is detected. It also interacts with the user interface to receive command about starting/stopping the watering operation.
 
 ## Major subsystem divisions to be worked on by divided up teams
-### Movement and dispensing subsystem
+### Movement and obstacle detection subsystem
 #### Team members:
 1. Aditi Hegde
 2. Amar GM
