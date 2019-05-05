@@ -3,14 +3,14 @@
 
 
 ## Flow Chart:
-### Movement and fertiliser subsystem
+### Movement and obstacle detection subsystem
 ![SS1](https://user-images.githubusercontent.com/47279973/55503199-d9f96380-566b-11e9-99e4-ade8306ca640.PNG)
 
 ### Seed dropping and watering subsystem
 ![SS2](https://user-images.githubusercontent.com/47279973/55503251-ed0c3380-566b-11e9-8149-a67dd29406c8.PNG)
 
 ## Circuit Diagrams:
-### Movement and fertiliser subsystem
+### Movement and obstacle detection subsystem
 ![odnoasddn](https://user-images.githubusercontent.com/47279973/54312095-194c0b80-45fc-11e9-91d4-0a695eff84dc.PNG)
 
 ### Seed dropping and watering subsystem
@@ -18,7 +18,7 @@
 
 
 ## Bill Of Materials:
- ### Movement,Obstacles detection and Fertilizer dropping:
+ ### Movement and obstacle detection dropping:
  |Sl.No.|Part Name| Material to be used|Description of the part|Quantity required|Fabrication process(if needed)|
  |------|---------|--------------------|-----------------------|-----------------|------------------------------|
  |01|Fertilizer Dropper| DC Motor|12V,60 RPM |1|-|
