@@ -90,6 +90,7 @@ Design a seed sowing bot which sows seeds with accuracy,should be sensitive to t
   width : 30 cm
       
   height: 25 cm
+
 5.Storage of seeds(quantity):500
 
 6.Types of seeds to be stored: 1 type
@@ -100,25 +101,23 @@ Design a seed sowing bot which sows seeds with accuracy,should be sensitive to t
 
 ## FUNCTIONS :
 
- 1.It should check for the presence of seeds, water and fertilizer.
+ 1.It should check for the presence of seeds, water.
 
- 2.It should signal if any of the containers containing seeds, water and fertilizer is empty.
+ 2.It should store seeds, water.
 
- 3.It should store seeds, water and fertilizers.
+ 3.It should signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
 
- 4.It should signal the user for instructions regarding distance between each seed sowing and dimensions of sowing area.
+ 4.It should dig the soil.
 
- 5.It should dig the soil.
+ 5.It should sow the seeds.
 
- 6.It should sow the seeds.
+ 6.It should water the soil.
 
- 7.It should water the soil.
+ 7.It should cover the seeds with soil.
 
- 8.It should cover the seeds with soil.
+ 8.It should detect of the obstacle.
 
- 9.It should detect of the obstacle.
-
- 10.It should signal after the completion of the process.
+ 9.It should signal after the completion of the process.
 
 
 
