@@ -4,10 +4,12 @@
 
 ## Flow Chart:
 ### Movement and obstacle detection subsystem
-![SS1](https://user-images.githubusercontent.com/47279973/55503199-d9f96380-566b-11e9-99e4-ade8306ca640.PNG)
+![Untitled Diagram (3)](https://user-images.githubusercontent.com/47279973/57203897-4f40b700-6fd1-11e9-80db-824b70616415.png)
+
 
 ### Seed dropping and watering subsystem
-![SS2](https://user-images.githubusercontent.com/47279973/55503251-ed0c3380-566b-11e9-8149-a67dd29406c8.PNG)
+![Untitled Diagram (5)](https://user-images.githubusercontent.com/47279973/57203864-0ab51b80-6fd1-11e9-8f2f-cf4b64622ac4.png)
+
 
 ## Circuit Diagrams:
 ### Movement and obstacle detection subsystem
@@ -62,9 +64,10 @@
  |14|Micro Controller|Arduino Mega|AT2560 |1|-|
 # Overall BOT
 ## 3D Model
+![WhatsApp Image 2019-05-06 at 00 20 17](https://user-images.githubusercontent.com/47279973/57204028-51574580-6fd2-11e9-8b6d-4c620c635be0.jpeg)
 
 ## Flow Chart
-![Untitled Diagram (2)](https://user-images.githubusercontent.com/47279973/55503595-9b17dd80-566c-11e9-9c90-b71d6366bcbe.png)
+![Untitled Diagram (4)](https://user-images.githubusercontent.com/47279973/57203910-6bdcef00-6fd1-11e9-8e65-e1ad1fbfd235.png)
 
 ## Circuit Diagram
 ![agdfggdfga](https://user-images.githubusercontent.com/47279973/54312934-2538cd00-45fe-11e9-878d-92ff146e5007.PNG)
