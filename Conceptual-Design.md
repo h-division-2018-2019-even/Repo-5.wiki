@@ -9,10 +9,9 @@
  1.  Dig the soil.
  2.  Sow the seeds.
  3.  Water the soil.
- 4.  Sprinkle fertilizer after watering the soil.
- 5.  Cover the seeds with soil.
- 6. Detection of the obstacle.
- 7. Signal after the completion of the process.
+ 4.  Cover the seeds with soil.
+ 5. Detection of the obstacle.
+ 6. Signal after the completion of the process.
 
 ## User Interaction-System Behaviour Table:
 |            User Action        |          System Behaviour        |
@@ -20,16 +19,15 @@
 |Turn on the bot|-|
 |-|Check for the presence seeds, water and fertilizer|
 |-|Prompt if any of the containers containing seeds, water and fertilizer is empty|
-|Loading of seeds, water and fertilizer if needed|-|
-|-|Accepts seeds, water and fertilizers|
-|-|Stores seeds, water and fertilizers|
+|Loading of seeds, water if needed|-|
+|-|Accepts seeds, water|
+|-|Stores seeds, water|
 |-|Prompts the user for instructions regarding distance between each seed sowing and dimensions of sowing area|
 |Enter the instructions about distance between each seed sowing and dimensions of sowing area|-|
 |-|Accepts the input|
 |-|Starts digging the soil|
 |-|Sows seeds|
 |-|Waters the soil|
-|-|Sprinkles fertilizer|
 |-|Covers the seeds with soil|
 |-|Senses for the presence of obstacles|
 |-|Prompts user if obstacle is found|
@@ -76,9 +74,9 @@
 
 *Helical rotor connected with wheels  used for fertiliser dropping
 
-*Stepper controlled wheel used for seed dropping
+*DC motor controlled wheel used for seed dropping
 
-*Stepper controlled tap mechanism used for watering
+* Submersiblle pump used for watering
 
 
 ![whatsapp image 2019-02-17 at 09 24 51 1](https://user-images.githubusercontent.com/47279973/52917996-a8c11000-3317-11e9-818c-42e9ad5009e7.jpeg)
